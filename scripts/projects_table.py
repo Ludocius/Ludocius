@@ -1,5 +1,6 @@
 """Rewrite the README projects table from the owner's GitHub contributions of the last year."""
 import datetime
+import html
 import json
 import os
 import re
@@ -9,11 +10,12 @@ import urllib.request
 # Repos left out on purpose: the profile repo itself and work the owner chose not to list.
 EXCLUDED = {"Ludocius/Ludocius", "JuanOlaya/juanolaya.github.io"}
 ACTIVE_DAYS, SLOWING_DAYS = 14, 60
+ABOUT_CHARS = 90
 START, END = "<!-- projects:start -->", "<!-- projects:end -->"
 
 QUERY = """query($login:String!,$from:DateTime!){user(login:$login){contributionsCollection(from:$from){
 commitContributionsByRepository(maxRepositories:50){
-repository{nameWithOwner url description isArchived isFork owner{login}}
+repository{name nameWithOwner url description isArchived isFork owner{login}}
 contributions(first:100,orderBy:{field:OCCURRED_AT,direction:DESC}){nodes{occurredAt commitCount}}}}}}"""
 
 
@@ -50,18 +52,23 @@ def describe(entry, login, today):
     rank, label = status(repo, days_idle)
     role = "Creator" if repo["owner"]["login"] == login else "Contributor"
     return rank, -recent, repo["nameWithOwner"], {
-        "name": f'[{repo["nameWithOwner"]}]({repo["url"]})', "role": role, "status": label,
-        "recent": recent, "last": last.isoformat(), "about": (repo["description"] or "").replace("|", "/"),
+        "name": f'[{repo["name"]}]({repo["url"]})', "role": role, "status": label,
+        "recent": recent, "last": last.isoformat(), "about": about(repo["description"]),
     }
 
 
+def about(description):
+    text = html.escape((description or "").replace("|", "/"), quote=False)
+    return text if len(text) <= ABOUT_CHARS else text[:ABOUT_CHARS - 1].rstrip() + "…"
+
+
 def table(rows):
-    lines = ["| Project | Role | Status | Commits (30 days) | Last activity | About |",
-             "|---|---|---|---:|---|---|"]
-    lines += [f'| {r["name"]} | {r["role"]} | {r["status"]} | {r["recent"]} | {r["last"]} | {r["about"]} |'
-              for r in rows]
-    note = (f"_Updated daily. Active: commits in the last {ACTIVE_DAYS} days; slowing down: last "
-            f"{SLOWING_DAYS} days; inactive: older; concluded: archived repository._")
+    # Three narrow columns, with detail stacked inside cells, so the table fits a phone screen.
+    lines = ["| Project | Status | Activity |", "|---|---|---|"]
+    lines += [f'| **{r["name"]}** · {r["role"]}<br><sub>{r["about"]}</sub> | {r["status"]} '
+              f'| {r["recent"]} commits / 30 days<br><sub>last {r["last"]}</sub> |' for r in rows]
+    note = (f"<sub>Updated hourly. Active: commits in the last {ACTIVE_DAYS} days; slowing down: last "
+            f"{SLOWING_DAYS} days; inactive: older; concluded: archived repository.</sub>")
     return "\n".join(lines + ["", note])
 
 

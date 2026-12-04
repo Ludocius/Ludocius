@@ -5,13 +5,13 @@ AI Software Engineer in Bogotá, Colombia. Five-plus years building backend syst
 ## Projects
 
 <!-- projects:start -->
-| Project | Role | Status | Commits (30 days) | Last activity | About |
-|---|---|---|---:|---|---|
-| [Ludocius/creep](https://github.com/Ludocius/creep) | Creator | 🟢 Active | 217 | 2026-12-04 | Model-agnostic CLI that finds vulnerabilities in your own code with whatever model you have, and tells you what it did not check. |
-| [yeisonrestrepo/code-conductor](https://github.com/yeisonrestrepo/code-conductor) | Contributor | 🟢 Active | 206 | 2026-12-03 | A governance layer for Claude Code sessions: hooks that check an agent's commands before they run, a spec-first workflow, and project memory the next session reads. |
-| [Ludocius/java-how-to-program-exercises](https://github.com/Ludocius/java-how-to-program-exercises) | Creator | ⚪ Inactive | 0 | 2026-09-05 | This repository is intended to allocate the exercises and the solution from the book: Java how to program late objects |
+| Project | Status | Activity |
+|---|---|---|
+| **[creep](https://github.com/Ludocius/creep)** · Creator<br><sub>Model-agnostic CLI that finds vulnerabilities in your own code with whatever model you ha…</sub> | 🟢 Active | 217 commits / 30 days<br><sub>last 2026-12-04</sub> |
+| **[code-conductor](https://github.com/yeisonrestrepo/code-conductor)** · Contributor<br><sub>A governance layer for Claude Code sessions: hooks that check an agent's commands before…</sub> | 🟢 Active | 206 commits / 30 days<br><sub>last 2026-12-03</sub> |
+| **[java-how-to-program-exercises](https://github.com/Ludocius/java-how-to-program-exercises)** · Creator<br><sub>This repository is intended to allocate the exercises and the solution from the book: Jav…</sub> | ⚪ Inactive | 0 commits / 30 days<br><sub>last 2026-09-05</sub> |
 
-_Updated daily. Active: commits in the last 14 days; slowing down: last 60 days; inactive: older; concluded: archived repository._
+<sub>Updated hourly. Active: commits in the last 14 days; slowing down: last 60 days; inactive: older; concluded: archived repository.</sub>
 <!-- projects:end -->
 
 ## Highlights
