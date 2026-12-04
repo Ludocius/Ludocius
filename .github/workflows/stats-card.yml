@@ -2,7 +2,7 @@ name: stats card
 
 on:
   schedule:
-    - cron: "17 6 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -19,6 +19,7 @@ jobs:
         run: |
           python3 scripts/stats_card.py "${{ github.repository_owner }}" assets
           python3 scripts/projects_table.py "${{ github.repository_owner }}" README.md
+          python3 scripts/last_activity.py "${{ github.repository_owner }}" README.md
       - name: Commit if changed
         run: |
           git add assets README.md

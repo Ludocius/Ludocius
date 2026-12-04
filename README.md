@@ -37,10 +37,12 @@ A governance layer for Claude Code sessions: hooks that check an agent's command
 
 ## GitHub activity
 
+<!-- activity:start -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
-  <img alt="Ludocius GitHub activity this year" src="assets/stats-light.svg" />
+  <img alt="GitHub activity this year" title="Last: commented on #447: fix(security): v0.8.1 release pentest · Ludocius/creep · 2026-12-04 16:30 UTC" src="assets/stats-light.svg" />
 </picture>
+<!-- activity:end -->
 
 ## Stack
 
