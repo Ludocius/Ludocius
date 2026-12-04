@@ -23,15 +23,16 @@ A governance layer for Claude Code sessions: hooks that check an agent's command
 - Fixed guard bypasses in the OpenCode plugin and supply-chain gaps in the installer (digest checks, npm `--prefix` isolation).
 - Cut CI time by splitting the test suite and sharding the Windows leg.
 
-### [juanolaya.github.io](https://github.com/JuanOlaya/juanolaya.github.io) · contributor
+## GitHub activity
 
-- Migrated p5.js sketches and games to TypeScript and Vite in p5 2 instance mode, added an offline PWA with Workbox, and moved pages onto a shared style contract.
-
-**2026 on GitHub:** 756 commits, 371 pull requests, 418 issues, 28 reviews.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Ludocius&theme=dark&hide_border=true" />
+  <img alt="Ludocius GitHub contributions and streak" src="https://streak-stats.demolab.com?user=Ludocius&hide_border=true" />
+</picture>
 
 ## Stack
 
-- **Backend:** Java (Spring Boot, Vavr, Reactor), Go, Kotlin, Python (Django)
+- **Backend:** Java (Spring Boot, Vavr, Reactor), Kotlin, Python (Django)
 - **Architecture:** Clean and Hexagonal Architecture, event-driven, CQRS, REST
 - **Cloud and CI/CD:** AWS (serverless, RDS, EC2), GCP, Azure; Jenkins, GitHub Actions, Azure DevOps, CircleCI, Tekton; Docker, Kubernetes
 - **Data:** PostgreSQL, MySQL, Oracle SQL, DynamoDB, MongoDB, Kafka, Redis
