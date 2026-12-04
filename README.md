@@ -26,8 +26,8 @@ A governance layer for Claude Code sessions: hooks that check an agent's command
 ## GitHub activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Ludocius&theme=dark&hide_border=true" />
-  <img alt="Ludocius GitHub contributions and streak" src="https://streak-stats.demolab.com?user=Ludocius&hide_border=true" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
+  <img alt="Ludocius GitHub activity this year" src="assets/stats-light.svg" />
 </picture>
 
 ## Stack
