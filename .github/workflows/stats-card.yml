@@ -1,4 +1,4 @@
-name: stats card
+name: profile cards
 
 on:
   schedule:
@@ -17,8 +17,9 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          python3 scripts/profile_cards.py profile.json assets
           python3 scripts/stats_card.py "${{ github.repository_owner }}" assets
-          python3 scripts/projects_table.py "${{ github.repository_owner }}" README.md
+          python3 scripts/project_cards.py "${{ github.repository_owner }}" README.md profile.json
           python3 scripts/last_activity.py "${{ github.repository_owner }}" README.md
       - name: Commit if changed
         run: |
@@ -26,5 +27,5 @@ jobs:
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: refresh stats card and projects"
+          git commit -m "chore: refresh profile cards"
           git push

@@ -1,0 +1,31 @@
+{
+  "name": "Luis Fernando Pinzon Marroquin",
+  "initials": "LF",
+  "title": "AI Software Engineer · Bogotá, Colombia",
+  "summary": "Five-plus years building backend systems in Java across tech consulting, fintech and e-commerce: Accenture, Lulo Bank, Mercado Libre, CI&T and Lean Tech. Since 2026 I also build open-source AI security and agent governance tooling, developed with spec-driven development and AI agents.",
+  "stack": [
+    ["Backend", ["Java", "Spring Boot", "Vavr", "Reactor", "Kotlin", "Python", "Django"]],
+    ["Architecture", ["Clean", "Hexagonal", "Event-driven", "CQRS", "REST"]],
+    ["Cloud", ["AWS serverless", "RDS", "EC2", "GCP", "Azure"]],
+    ["CI/CD", ["Jenkins", "GitHub Actions", "Azure DevOps", "CircleCI", "Tekton", "Docker", "Kubernetes"]],
+    ["Data", ["PostgreSQL", "MySQL", "Oracle SQL", "DynamoDB", "MongoDB", "Kafka", "Redis"]],
+    ["AI-assisted", ["Claude Code", "GitHub Copilot", "OpenCode", "AI agents", "Prompt engineering"]]
+  ],
+  "highlights": {
+    "Ludocius/creep": [
+      "Calibrates the model per vulnerability class; a planner that never reads the scanned code.",
+      "One gateway redacts secrets and logs every request; model output never runs on the host.",
+      "Eight releases up to v0.7.0, built through a developer, tester, pentester and auditor agent loop."
+    ],
+    "yeisonrestrepo/code-conductor": [
+      "Brought guard enforcement and cc-* commands to Codex CLI, OpenCode and Antigravity CLI.",
+      "Fixed guard bypasses in the OpenCode plugin and supply-chain gaps in the installer.",
+      "Cut CI time by splitting the test suite and sharding the Windows leg."
+    ]
+  },
+  "links": [
+    {"name": "linkedin", "label": "LinkedIn", "icon": "in", "url": "https://www.linkedin.com/in/luisfermarroquin/"},
+    {"name": "codewars", "label": "Codewars", "icon": "CW", "url": "https://www.codewars.com/users/Ludocius"},
+    {"name": "coursera", "label": "Coursera", "icon": "C", "url": "https://www.coursera.org/user/9f6be8385667b5184b46bcaf4a8427d3"}
+  ]
+}

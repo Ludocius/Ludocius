@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="44" viewBox="0 0 128 44" role="img" aria-label="LinkedIn">
+<style>text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}.value{font-size:17px;font-weight:700;text-anchor:middle}.label{font-size:10.5px;text-anchor:middle}.name{font-size:15px;font-weight:700}.hero{font-size:20px;font-weight:700}.body{font-size:12px}.small{font-size:11px}.chip{font-size:11px;font-weight:700;text-anchor:middle}</style>
+<rect width="128" height="44" rx="8" fill="#262729"/>
+<polygon points="24.0,8.0 36.2,15.0 36.2,29.0 24.0,36.0 11.8,29.0 11.8,15.0" fill="#b1361e"/><text x="24" y="25.2" class="chip" style="font-size:9px" fill="#ffffff">in</text><text x="46" y="27" class="name" style="font-size:13px" fill="#e6e6e6">LinkedIn</text>
+</svg>
