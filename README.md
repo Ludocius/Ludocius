@@ -1,19 +1,45 @@
 # Luis Fernando Pinzon Marroquin
 
-Software Engineer based in Bogota, Colombia with 5+ years of experience building backend systems at scale. Interested in open source and always looking for projects to contribute to.
+AI Software Engineer in Bogotá, Colombia. Five-plus years building backend systems in tech consulting, fintech and e-commerce (Accenture, Lulo Bank, Mercado Libre, CI&T, Lean Tech). In 2026 I moved most of my open-source time to AI-assisted security and agent governance tooling, built with spec-driven development and AI agents.
 
-## What I do
+## Open source in 2026
 
-- Design and build backend services in **Java** and **Kotlin** (Spring Boot, Clean/Hexagonal Architecture)
-- Ship **Python** services with Django and AWS SDK
-- Build cloud infrastructure on **AWS** (serverless, event-driven) and **GCP**
-- Set up CI/CD pipelines (Jenkins, GitHub Actions, Azure DevOps, CircleCI)
-- Work with **PostgreSQL**, **DynamoDB**, **MongoDB**, **Kafka**, and **Redis**
-- Integrate AI-assisted workflows (GitHub Copilot, Claude Code) into development processes
+### [creep](https://github.com/Ludocius/creep) · creator · Go · Apache-2.0
+
+A model-agnostic CLI that finds vulnerabilities in your own code with whatever model you have, small or large, local or cloud, and tells you what it did not check.
+
+- Calibrates the model per vulnerability class and refuses one that is unfit; a deterministic planner that never reads the scanned code; the model reads redacted slices in a closed schema.
+- Every model call goes through one gateway that redacts secrets and writes a write-ahead `egress.log`; model output is never executed on the host; no telemetry.
+- A nightly scan verifies findings by running PoCs in a hardened sandbox; reports in SARIF, JSON, Markdown and HTML; a read-only MCP server.
+- Eight releases from `v0.1.0` (Nov 17) to `v0.7.0` (Dec 3), signed commits, CodeQL and OpenSSF Scorecard, Homebrew and Scoop packages.
+- Built through an agent loop (developer → tester → pentester → auditor) with ADRs and a threat model.
+
+### [code-conductor](https://github.com/yeisonrestrepo/code-conductor) · contributor
+
+A governance layer for Claude Code sessions: hooks that check an agent's commands before they run, a spec-first workflow and project memory.
+
+- Brought guard enforcement, `cc-*` commands, band agents and context injection to Codex CLI, OpenCode and Antigravity CLI.
+- Added the proxy agent as the default front door, with a checked outbound wrap.
+- Fixed guard bypasses in the OpenCode plugin and supply-chain gaps in the installer (digest checks, npm `--prefix` isolation).
+- Cut CI time by splitting the test suite and sharding the Windows leg.
+
+### [juanolaya.github.io](https://github.com/JuanOlaya/juanolaya.github.io) · contributor
+
+- Migrated p5.js sketches and games to TypeScript and Vite in p5 2 instance mode, added an offline PWA with Workbox, and moved pages onto a shared style contract.
+
+**2026 on GitHub:** 756 commits, 371 pull requests, 418 issues, 28 reviews.
+
+## Stack
+
+- **Backend:** Java (Spring Boot, Vavr, Reactor), Go, Kotlin, Python (Django)
+- **Architecture:** Clean and Hexagonal Architecture, event-driven, CQRS, REST
+- **Cloud and CI/CD:** AWS (serverless, RDS, EC2), GCP, Azure; Jenkins, GitHub Actions, Azure DevOps, CircleCI, Tekton; Docker, Kubernetes
+- **Data:** PostgreSQL, MySQL, Oracle SQL, DynamoDB, MongoDB, Kafka, Redis
+- **AI-assisted development:** Claude Code, GitHub Copilot, OpenCode, AI agents, prompt engineering
 
 ## Links
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luis-fernando-pinzon-marroquin-a226001a0/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luisfermarroquin/)
 [![Codewars](https://img.shields.io/badge/Codewars-B1361E?style=flat&logo=codewars&logoColor=white)](https://www.codewars.com/users/Ludocius)
 [![Coursera](https://img.shields.io/badge/Coursera-0056D2?style=flat&logo=coursera&logoColor=white)](https://www.coursera.org/user/9f6be8385667b5184b46bcaf4a8427d3)
 [![Credly](https://img.shields.io/badge/Credly-FF6B00?style=flat&logo=credly&logoColor=white)](https://www.credly.com/users/luis-fernando-pinzon-marroquin)
