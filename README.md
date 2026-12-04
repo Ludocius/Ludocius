@@ -2,7 +2,19 @@
 
 AI Software Engineer in Bogotá, Colombia. Five-plus years building backend systems in tech consulting, fintech and e-commerce (Accenture, Lulo Bank, Mercado Libre, CI&T, Lean Tech). In 2026 I moved most of my open-source time to AI-assisted security and agent governance tooling, built with spec-driven development and AI agents.
 
-## Open source in 2026
+## Projects
+
+<!-- projects:start -->
+| Project | Role | Status | Commits (30 days) | Last activity | About |
+|---|---|---|---:|---|---|
+| [Ludocius/creep](https://github.com/Ludocius/creep) | Creator | 🟢 Active | 217 | 2026-12-04 | Model-agnostic CLI that finds vulnerabilities in your own code with whatever model you have, and tells you what it did not check. |
+| [yeisonrestrepo/code-conductor](https://github.com/yeisonrestrepo/code-conductor) | Contributor | 🟢 Active | 206 | 2026-12-03 | A governance layer for Claude Code sessions: hooks that check an agent's commands before they run, a spec-first workflow, and project memory the next session reads. |
+| [Ludocius/java-how-to-program-exercises](https://github.com/Ludocius/java-how-to-program-exercises) | Creator | ⚪ Inactive | 0 | 2026-09-05 | This repository is intended to allocate the exercises and the solution from the book: Java how to program late objects |
+
+_Updated daily. Active: commits in the last 14 days; slowing down: last 60 days; inactive: older; concluded: archived repository._
+<!-- projects:end -->
+
+## Highlights
 
 ### [creep](https://github.com/Ludocius/creep) · creator · Go · Apache-2.0
 

@@ -16,12 +16,14 @@ jobs:
       - name: Render cards
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/stats_card.py "${{ github.repository_owner }}" assets
+        run: |
+          python3 scripts/stats_card.py "${{ github.repository_owner }}" assets
+          python3 scripts/projects_table.py "${{ github.repository_owner }}" README.md
       - name: Commit if changed
         run: |
-          git add assets
+          git add assets README.md
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: refresh stats card"
+          git commit -m "chore: refresh stats card and projects"
           git push
