@@ -47,30 +47,45 @@ def hexagon(cx, cy, r):
     return " ".join(f"{x:.1f},{y:.1f}" for x, y in points)
 
 
-def metric_cells(items, theme, x0, width):
-    cells = []
+# Wide fits one row on desktop; compact stacks the header over a 3x2 grid for phones.
+LAYOUTS = {
+    "": {"left": 180, "top": 0, "cell": 86, "columns": 6, "header_y": 0},
+    "-compact": {"left": 12, "top": 64, "cell": 110, "columns": 3, "header_y": 4},
+}
+ROW_HEIGHT = 58
+
+
+def metric_cells(items, theme, layout):
+    cells, cell = [], layout["cell"]
     for i, (value, label) in enumerate(items):
-        x = x0 + i * width
+        column, row = i % layout["columns"], i // layout["columns"]
+        x, y = layout["left"] + column * cell, layout["top"] + row * ROW_HEIGHT
         cells.append(
-            f'<text x="{x + width / 2}" y="34" class="value" fill="{theme["text"]}">{value:,}</text>'
-            f'<text x="{x + width / 2}" y="52" class="label" fill="{theme["muted"]}">{label}</text>'
+            f'<text x="{x + cell / 2}" y="{y + 34}" class="value" fill="{theme["text"]}">{value:,}</text>'
+            f'<text x="{x + cell / 2}" y="{y + 52}" class="label" fill="{theme["muted"]}">{label}</text>'
         )
-        if i:
-            cells.append(f'<line x1="{x}" y1="18" x2="{x}" y2="56" stroke="{theme["sep"]}"/>')
+        if column:
+            cells.append(f'<line x1="{x}" y1="{y + 18}" x2="{x}" y2="{y + 56}" stroke="{theme["sep"]}"/>')
     return "".join(cells)
 
 
-def render(login, year, items, theme):
-    cell, left = 86, 180
-    width = left + cell * len(items) + 12
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="72" viewBox="0 0 {width} 72" role="img" aria-label="{login} GitHub activity in {year}">
+def header(login, year, theme, top):
+    return (f'<polygon points="{hexagon(34, top + 36, 22)}" fill="{theme["chip"]}"/>'
+            f'<text x="34" y="{top + 40}" class="year" fill="#ffffff">{year}</text>'
+            f'<text x="64" y="{top + 33}" class="login" fill="{theme["text"]}">{login}</text>'
+            f'<text x="64" y="{top + 51}" class="label" style="text-anchor:start" '
+            f'fill="{theme["muted"]}">GitHub activity</text>')
+
+
+def render(login, year, items, theme, layout):
+    rows = -(-len(items) // layout["columns"])
+    width = layout["left"] + layout["cell"] * layout["columns"] + 12
+    height = max(72, layout["top"] + rows * ROW_HEIGHT + 14)
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{login} GitHub activity in {year}">
 <style>text{{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}}.value{{font-size:17px;font-weight:700;text-anchor:middle}}.label{{font-size:10.5px;text-anchor:middle}}.login{{font-size:14px;font-weight:700}}.year{{font-size:11px;font-weight:700;text-anchor:middle}}</style>
-<rect width="{width}" height="72" rx="8" fill="{theme["bg"]}"/>
-<polygon points="{hexagon(34, 36, 22)}" fill="{theme["chip"]}"/>
-<text x="34" y="40" class="year" fill="#ffffff">{year}</text>
-<text x="64" y="33" class="login" fill="{theme["text"]}">{login}</text>
-<text x="64" y="51" class="label" style="text-anchor:start" fill="{theme["muted"]}">GitHub activity</text>
-{metric_cells(items, theme, left, cell)}
+<rect width="{width}" height="{height}" rx="8" fill="{theme["bg"]}"/>
+{header(login, year, theme, layout["header_y"])}
+{metric_cells(items, theme, layout)}
 </svg>
 """
 
@@ -81,8 +96,9 @@ def main():
     items = metrics(fetch_stats(login, os.environ["GITHUB_TOKEN"], year))
     os.makedirs(out_dir, exist_ok=True)
     for name, theme in THEMES.items():
-        with open(os.path.join(out_dir, f"stats-{name}.svg"), "w", encoding="utf-8") as card:
-            card.write(render(login, year, items, theme))
+        for suffix, layout in LAYOUTS.items():
+            with open(os.path.join(out_dir, f"stats-{name}{suffix}.svg"), "w", encoding="utf-8") as card:
+                card.write(render(login, year, items, theme, layout))
 
 
 if __name__ == "__main__":

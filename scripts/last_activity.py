@@ -59,8 +59,11 @@ def handover(events):
 def picture(hover):
     title = html.escape(hover, quote=True)
     return (f'{START}\n<picture>\n'
+            f'  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" '
+            f'srcset="assets/stats-dark-compact.svg" />\n'
+            f'  <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg" />\n'
             f'  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />\n'
-            f'  <img alt="GitHub activity this year" title="{title}" src="assets/stats-light.svg" />\n'
+            f'  <img alt="GitHub activity this year" title="{title}" width="100%" src="assets/stats-light.svg" />\n'
             f'</picture>\n{END}')
 
 
