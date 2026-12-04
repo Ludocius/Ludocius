@@ -39,14 +39,16 @@ def describe(event):
         return f"{verb} #{payload['issue']['number']}: {short(payload['issue']['title'])}"
     if kind == "PushEvent":
         commits = payload.get("commits") or []
-        return f"pushed: {short(commits[-1]['message'])}" if commits else "pushed commits"
+        branch = payload.get("ref", "").removeprefix("refs/heads/") or "a branch"
+        return f"pushed: {short(commits[-1]['message'])}" if commits else f"pushed to {branch}"
     if kind == "ReleaseEvent":
         return f"released {payload['release']['tag_name']}"
     return None
 
 
 def handover(events):
-    for event in events:
+    # The events API does not return events strictly newest first; a late PushEvent can lead the list.
+    for event in sorted(events, key=lambda e: e["created_at"], reverse=True):
         if event["repo"]["name"] in SKIPPED_REPOS:
             continue
         summary = describe(event)
