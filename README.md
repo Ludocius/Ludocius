@@ -60,8 +60,8 @@
 
 <a href="https://www.linkedin.com/in/luisfermarroquin/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg" /><img alt="LinkedIn" height="44" src="assets/link-linkedin-light.svg" /></picture></a>
 <a href="https://www.codewars.com/users/Ludocius"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-codewars-dark.svg" /><img alt="Codewars" height="44" src="assets/link-codewars-light.svg" /></picture></a>
+<a href="https://www.hackerrank.com/profile/Ludocius"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-hackerrank-dark.svg" /><img alt="HackerRank" height="44" src="assets/link-hackerrank-light.svg" /></picture></a>
 <a href="https://www.coursera.org/user/9f6be8385667b5184b46bcaf4a8427d3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-coursera-dark.svg" /><img alt="Coursera" height="44" src="assets/link-coursera-light.svg" /></picture></a>
-<a href="https://www.codewars.com/users/Ludocius"><img alt="Codewars rank" height="44" src="https://www.codewars.com/users/Ludocius/badges/large" /></a>
 
 ---
 

@@ -4,12 +4,72 @@
   "title": "AI Software Engineer · Bogotá, Colombia",
   "summary": "Five-plus years building backend systems in Java across tech consulting, fintech and e-commerce: Accenture, Lulo Bank, Mercado Libre, CI&T and Lean Tech. Since 2026 I also build open-source AI security and agent governance tooling, developed with spec-driven development and AI agents.",
   "stack": [
-    ["Backend", ["Java", "Spring Boot", "Vavr", "Reactor", "Kotlin", "Python", "Django"]],
-    ["Architecture", ["Clean", "Hexagonal", "Event-driven", "CQRS", "REST"]],
-    ["Cloud", ["AWS serverless", "RDS", "EC2", "GCP", "Azure"]],
-    ["CI/CD", ["Jenkins", "GitHub Actions", "Azure DevOps", "CircleCI", "Tekton", "Docker", "Kubernetes"]],
-    ["Data", ["PostgreSQL", "MySQL", "Oracle SQL", "DynamoDB", "MongoDB", "Kafka", "Redis"]],
-    ["AI-assisted", ["Claude Code", "GitHub Copilot", "OpenCode", "AI agents", "Prompt engineering"]]
+    [
+      "Backend",
+      [
+        "Java",
+        "Spring Boot",
+        "Vavr",
+        "Reactor",
+        "Kotlin",
+        "Python",
+        "Django"
+      ]
+    ],
+    [
+      "Architecture",
+      [
+        "Clean",
+        "Hexagonal",
+        "Event-driven",
+        "CQRS",
+        "REST"
+      ]
+    ],
+    [
+      "Cloud",
+      [
+        "AWS serverless",
+        "RDS",
+        "EC2",
+        "GCP",
+        "Azure"
+      ]
+    ],
+    [
+      "CI/CD",
+      [
+        "Jenkins",
+        "GitHub Actions",
+        "Azure DevOps",
+        "CircleCI",
+        "Tekton",
+        "Docker",
+        "Kubernetes"
+      ]
+    ],
+    [
+      "Data",
+      [
+        "PostgreSQL",
+        "MySQL",
+        "Oracle SQL",
+        "DynamoDB",
+        "MongoDB",
+        "Kafka",
+        "Redis"
+      ]
+    ],
+    [
+      "AI-assisted",
+      [
+        "Claude Code",
+        "GitHub Copilot",
+        "OpenCode",
+        "AI agents",
+        "Prompt engineering"
+      ]
+    ]
   ],
   "highlights": {
     "Ludocius/creep": [
@@ -24,8 +84,29 @@
     ]
   },
   "links": [
-    {"name": "linkedin", "label": "LinkedIn", "icon": "in", "url": "https://www.linkedin.com/in/luisfermarroquin/"},
-    {"name": "codewars", "label": "Codewars", "icon": "CW", "url": "https://www.codewars.com/users/Ludocius"},
-    {"name": "coursera", "label": "Coursera", "icon": "C", "url": "https://www.coursera.org/user/9f6be8385667b5184b46bcaf4a8427d3"}
+    {
+      "name": "linkedin",
+      "label": "LinkedIn",
+      "icon": "in",
+      "url": "https://www.linkedin.com/in/luisfermarroquin/"
+    },
+    {
+      "name": "codewars",
+      "label": "Codewars",
+      "icon": "CW",
+      "url": "https://www.codewars.com/users/Ludocius"
+    },
+    {
+      "name": "hackerrank",
+      "label": "HackerRank",
+      "icon": "HR",
+      "url": "https://www.hackerrank.com/profile/Ludocius"
+    },
+    {
+      "name": "coursera",
+      "label": "Coursera",
+      "icon": "C",
+      "url": "https://www.coursera.org/user/9f6be8385667b5184b46bcaf4a8427d3"
+    }
   ]
 }
