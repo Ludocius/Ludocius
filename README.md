@@ -43,7 +43,7 @@
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-compact.svg" />
   <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
-  <img alt="GitHub activity this year" title="Last: commented on #459: docs: v0.9.0 release in README and AGENTS Current state · Ludocius/creep · 2026-12-05 17:12 UTC" width="100%" src="assets/stats-light.svg" />
+  <img alt="GitHub activity this year" title="Last: assigned issue #437: feat: evaluate folding Define-band subagents into the main loop, keep… · yeisonrestrepo/code-conductor · 2026-12-07 01:49 UTC" width="100%" src="assets/stats-light.svg" />
 </picture>
 <!-- activity:end -->
 
