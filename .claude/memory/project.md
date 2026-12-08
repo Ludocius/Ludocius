@@ -5,7 +5,7 @@ Shared memory for the Ludocius GitHub profile repo: decisions, conventions, debt
 ## Current State
 <!-- Bounded digest, max 40 lines, each line max 200 characters. History below is append-only. -->
 - Active spec: none
-- Last checkpoint: Checkpoint [2026-12-08 16:30]
+- Last checkpoint: Checkpoint [2026-12-08 16:33]
 ### Conventions
 - Card scripts read external sites fail-open: a failing source logs `::warning::` and is skipped, the workflow must not fail.
 - HackerRank activity comes from `recent_challenges` (cursor paging); never from `submission_histories`, which lags days.
@@ -15,7 +15,8 @@ Shared memory for the Ludocius GitHub profile repo: decisions, conventions, debt
 - HackerRank endpoints are undocumented/unofficial; they may change or block runners without notice.
 - GitHub Events API trims PR payloads (no `title`); `last_activity.py` falls back to `PR #n` only.
 - `scripts/__pycache__/cards.cpython-313.pyc` is tracked in git; do not `rm -rf scripts/__pycache__`.
-- `actions/checkout@v4` triggers a Node 20 deprecation warning in both repos; bump to v5 later.
+- `actions/checkout@v4` triggers a Node 20 deprecation warning in both repos; bump to v5 later. (Resolved 2026-12-08: v5.)
+- README card images are cached ~5 min; use Ctrl+F5 before assuming a card did not update.
 <!-- end current state -->
 
 ## Checkpoint [2026-12-08 16:30]
@@ -43,3 +44,15 @@ Shared memory for the Ludocius GitHub profile repo: decisions, conventions, debt
 - Codewars sync reads only page 0 (200 newest katas); fine for hourly runs.
 - `.idea/` files are staged in the index (not by Claude); never committed this session.
 - Tracked `scripts/__pycache__/cards.cpython-313.pyc` must not be deleted when cleaning caches.
+
+## Checkpoint [2026-12-08 16:33]
+
+### Decisions
+- Bumped `actions/checkout` from v4 to v5 in `stats-card.yml` (Ludocius) and `sync.yml` (practice-log); both runs succeed with no Node 20 warning. Resolves the checkout debt item.
+- Verified via GraphQL `contributionsCollection` that practice-log commits count on the contribution graph (4 on 2026-12-08: 2 exercises + 2 setup commits).
+
+### Conventions
+- Verify contribution-graph effects with GraphQL `commitContributionsByRepository` for the day, not only the profile UI.
+
+### Debt / Workarounds
+- Profile README images are cached by GitHub/browser for ~5 minutes; a fresh card may need Ctrl+F5 to show new numbers.
