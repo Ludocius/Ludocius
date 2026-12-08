@@ -41,16 +41,51 @@ def metrics(stats):
     ]
 
 
+def get_json(url):
+    request = urllib.request.Request(url, headers={"User-Agent": "profile-stats-card"})
+    with urllib.request.urlopen(request, timeout=30) as response:
+        return json.load(response)
+
+
+def codewars_katas(login, year):
+    # Completed katas come newest first, so paging stops at the first page that reaches an older year.
+    url = f"https://www.codewars.com/api/v1/users/{login}/code-challenges/completed?page="
+    total, page, pages = 0, 0, 1
+    while page < pages:
+        body = get_json(f"{url}{page}")
+        dates = [kata["completedAt"][:4] for kata in body["data"]]
+        total += dates.count(str(year))
+        if not dates or min(dates) < str(year):
+            break
+        page, pages = page + 1, body["totalPages"]
+    return total
+
+
+def hackerrank_submissions(login, year):
+    history = get_json(f"https://www.hackerrank.com/rest/hackers/{login}/submission_histories")
+    return sum(int(count) for day, count in history.items() if day.startswith(str(year)))
+
+
+def fetch_exercises(login, year):
+    total = 0
+    for source in (codewars_katas, hackerrank_submissions):
+        try:
+            total += source(login, year)
+        except Exception as error:  # one failing site must not break the card
+            print(f"::warning::{source.__name__} skipped: {error}")
+    return total
+
+
 def hexagon(cx, cy, r):
     points = [(cx + r * dx, cy + r * dy) for dx, dy in
               [(0, -1), (0.87, -0.5), (0.87, 0.5), (0, 1), (-0.87, 0.5), (-0.87, -0.5)]]
     return " ".join(f"{x:.1f},{y:.1f}" for x, y in points)
 
 
-# Wide fits one row on desktop; compact stacks the header over a 3x2 grid for phones.
+# Wide fits one row on desktop; compact stacks the header over a 4+3 grid for phones.
 LAYOUTS = {
-    "": {"left": 180, "top": 0, "cell": 86, "columns": 6, "header_y": 0},
-    "-compact": {"left": 12, "top": 64, "cell": 110, "columns": 3, "header_y": 4},
+    "": {"left": 180, "top": 0, "cell": 86, "columns": 7, "header_y": 0},
+    "-compact": {"left": 12, "top": 64, "cell": 110, "columns": 4, "header_y": 4},
 }
 ROW_HEIGHT = 58
 
@@ -94,6 +129,7 @@ def main():
     login, out_dir = sys.argv[1], sys.argv[2]
     year = datetime.date.today().year
     items = metrics(fetch_stats(login, os.environ["GITHUB_TOKEN"], year))
+    items.append((fetch_exercises(login, year), "exercises"))
     os.makedirs(out_dir, exist_ok=True)
     for name, theme in THEMES.items():
         for suffix, layout in LAYOUTS.items():
