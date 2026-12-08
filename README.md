@@ -24,6 +24,14 @@
   <img alt="creep: Active, Model-agnostic CLI that finds vulnerabilities in your own code with whatever model you have, and tells you what it did not check." width="100%" src="assets/projects/creep-light.svg" />
 </picture>
 </a>
+<a href="https://github.com/Ludocius/practice-log">
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/practice-log-dark-compact.svg" />
+  <source media="(max-width: 640px)" srcset="assets/projects/practice-log-light-compact.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/practice-log-dark.svg" />
+  <img alt="practice-log: Active, Codewars and HackerRank practice, one commit per exercise" width="100%" src="assets/projects/practice-log-light.svg" />
+</picture>
+</a>
 <a href="https://github.com/Ludocius/java-how-to-program-exercises">
 <picture>
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/java-how-to-program-exercises-dark-compact.svg" />
