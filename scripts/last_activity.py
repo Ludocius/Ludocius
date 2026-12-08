@@ -26,14 +26,20 @@ def short(text):
     return line if len(line) <= MAX_TITLE else line[:MAX_TITLE - 1] + "…"
 
 
+def pr_label(pr):
+    # The events API trims PR payloads; the title is often missing.
+    title = pr.get("title")
+    return f"PR #{pr['number']}: {short(title)}" if title else f"PR #{pr['number']}"
+
+
 def describe(event):
     payload, kind = event["payload"], event["type"]
     if kind == "PullRequestEvent":
         pr = payload["pull_request"]
         verb = "merged" if payload["action"] == "closed" and pr.get("merged") else payload["action"]
-        return f"{verb} PR #{pr['number']}: {short(pr['title'])}"
+        return f"{verb} {pr_label(pr)}"
     if kind == "PullRequestReviewEvent":
-        return f"reviewed PR #{payload['pull_request']['number']}: {short(payload['pull_request']['title'])}"
+        return f"reviewed {pr_label(payload['pull_request'])}"
     if kind in ("IssuesEvent", "IssueCommentEvent"):
         verb = "commented on" if kind == "IssueCommentEvent" else f"{payload['action']} issue"
         return f"{verb} #{payload['issue']['number']}: {short(payload['issue']['title'])}"
