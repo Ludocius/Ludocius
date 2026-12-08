@@ -8,20 +8,20 @@
 ## Projects
 
 <!-- projects:start -->
-<a href="https://github.com/Ludocius/creep">
-<picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/creep-dark-compact.svg" />
-  <source media="(max-width: 640px)" srcset="assets/projects/creep-light-compact.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/creep-dark.svg" />
-  <img alt="creep: Active, Model-agnostic CLI that finds vulnerabilities in your own code with whatever model you have, and tells you what it did not check." width="100%" src="assets/projects/creep-light.svg" />
-</picture>
-</a>
 <a href="https://github.com/yeisonrestrepo/code-conductor">
 <picture>
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark-compact.svg" />
   <source media="(max-width: 640px)" srcset="assets/projects/code-conductor-light-compact.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark.svg" />
   <img alt="code-conductor: Active, A governance layer for Claude Code sessions: hooks that check an agent&#x27;s commands before they run, a spec-first workflow, and project memory the next session reads." width="100%" src="assets/projects/code-conductor-light.svg" />
+</picture>
+</a>
+<a href="https://github.com/Ludocius/creep">
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/creep-dark-compact.svg" />
+  <source media="(max-width: 640px)" srcset="assets/projects/creep-light-compact.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/creep-dark.svg" />
+  <img alt="creep: Active, Model-agnostic CLI that finds vulnerabilities in your own code with whatever model you have, and tells you what it did not check." width="100%" src="assets/projects/creep-light.svg" />
 </picture>
 </a>
 <a href="https://github.com/Ludocius/java-how-to-program-exercises">
@@ -43,7 +43,7 @@
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-compact.svg" />
   <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
-  <img alt="GitHub activity this year" title="Last: assigned issue #437: feat: evaluate folding Define-band subagents into the main loop, keep… · yeisonrestrepo/code-conductor · 2026-12-07 01:49 UTC" width="100%" src="assets/stats-light.svg" />
+  <img alt="GitHub activity this year" title="Last: merged PR #452 · yeisonrestrepo/code-conductor · 2026-12-08 20:47 UTC" width="100%" src="assets/stats-light.svg" />
 </picture>
 <!-- activity:end -->
 
