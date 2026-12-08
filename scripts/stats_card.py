@@ -61,14 +61,22 @@ def codewars_katas(login, year):
     return total
 
 
-def hackerrank_submissions(login, year):
-    history = get_json(f"https://www.hackerrank.com/rest/hackers/{login}/submission_histories")
-    return sum(int(count) for day, count in history.items() if day.startswith(str(year)))
+def hackerrank_challenges(login, year):
+    # submission_histories lags by a day or more; recent_challenges lists each solve within seconds.
+    url = f"https://www.hackerrank.com/rest/hackers/{login}/recent_challenges?limit=20&response_version=v2"
+    total, cursor = 0, ""
+    while True:
+        page = get_json(url + (f"&cursor={cursor}" if cursor else ""))
+        in_year = [c for c in page["models"] if c["created_at"].startswith(str(year))]
+        total += len(in_year)
+        if page["last_page"] or len(in_year) < len(page["models"]):
+            return total
+        cursor = page["cursor"]
 
 
 def fetch_exercises(login, year):
     total = 0
-    for source in (codewars_katas, hackerrank_submissions):
+    for source in (codewars_katas, hackerrank_challenges):
         try:
             total += source(login, year)
         except Exception as error:  # one failing site must not break the card
