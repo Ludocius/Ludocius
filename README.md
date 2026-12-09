@@ -13,7 +13,7 @@
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark-compact.svg" />
   <source media="(max-width: 640px)" srcset="assets/projects/code-conductor-light-compact.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark.svg" />
-  <img alt="code-conductor: Active, A governance layer for Claude Code sessions: hooks that check an agent&#x27;s commands before they run, a spec-first workflow, and project memory the next session reads." width="100%" src="assets/projects/code-conductor-light.svg" />
+  <img alt="code-conductor: Active, A governance layer built for Claude Code that also installs for OpenCode, Antigravity CLI and Codex CLI, with coverage that differs by harness: hooks that check an agent&#x27;s commands before they run, a spec-first workflow, and project memory the next session reads." width="100%" src="assets/projects/code-conductor-light.svg" />
 </picture>
 </a>
 <a href="https://github.com/Ludocius/creep">
