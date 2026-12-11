@@ -51,7 +51,7 @@
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-compact.svg" />
   <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
-  <img alt="GitHub activity this year" title="Last: labeled PR #467 · Ludocius/creep · 2026-12-09 16:08 UTC" width="100%" src="assets/stats-light.svg" />
+  <img alt="GitHub activity this year" title="Last: commented on #475: fix(cli): estimate shows progress and lists ignored dependency trees … · Ludocius/creep · 2026-12-11 20:56 UTC" width="100%" src="assets/stats-light.svg" />
 </picture>
 <!-- activity:end -->
 
