@@ -51,7 +51,7 @@
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-compact.svg" />
   <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
-  <img alt="GitHub activity this year" title="Last: commented on #475: fix(cli): estimate shows progress and lists ignored dependency trees … · Ludocius/creep · 2026-12-11 20:56 UTC" width="100%" src="assets/stats-light.svg" />
+  <img alt="GitHub activity this year" title="Last: closed issue #460: docs: Docusaurus documentation site with recorded GIFs for install an… · Ludocius/creep · 2026-12-11 22:48 UTC" width="100%" src="assets/stats-light.svg" />
 </picture>
 <!-- activity:end -->
 
