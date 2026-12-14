@@ -51,7 +51,7 @@
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-compact.svg" />
   <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
-  <img alt="GitHub activity this year" title="Last: closed issue #587: fix(redact): codeLike spares passwords made of common credential word… · Ludocius/creep · 2026-12-13 17:52 UTC" width="100%" src="assets/stats-light.svg" />
+  <img alt="GitHub activity this year" title="Last: labeled PR #629 · Ludocius/creep · 2026-12-14 07:52 UTC" width="100%" src="assets/stats-light.svg" />
 </picture>
 <!-- activity:end -->
 
