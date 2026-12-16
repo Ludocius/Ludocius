@@ -10,10 +10,10 @@
 <!-- projects:start -->
 <a href="https://github.com/Ludocius/creep">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/creep-dark-compact.svg?v=b2874c4ec0" />
-  <source media="(max-width: 640px)" srcset="assets/projects/creep-light-compact.svg?v=93f89a2a2b" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/creep-dark.svg?v=52077ab7d8" />
-  <img alt="creep: Active, Model-agnostic CLI that finds vulnerabilities in your own code with whatever model you have, and tells you what it did not check." width="100%" src="assets/projects/creep-light.svg?v=64f635d94a" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/creep-dark-compact.svg?v=3de5fda89f" />
+  <source media="(max-width: 640px)" srcset="assets/projects/creep-light-compact.svg?v=6de5130b49" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/creep-dark.svg?v=c52ae6cdd5" />
+  <img alt="creep: Active, Model-agnostic CLI that finds vulnerabilities in your own code with whatever model you have, and tells you what it did not check." width="100%" src="assets/projects/creep-light.svg?v=4472a0e8b3" />
 </picture>
 </a>
 <a href="https://github.com/yeisonrestrepo/code-conductor">
@@ -32,6 +32,14 @@
   <img alt="practice-log: Active, Codewars and HackerRank practice, one commit per exercise" width="100%" src="assets/projects/practice-log-light.svg?v=87b416c639" />
 </picture>
 </a>
+<a href="https://github.com/Ludocius/.github">
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/.github-dark-compact.svg?v=fc967da0dc" />
+  <source media="(max-width: 640px)" srcset="assets/projects/.github-light-compact.svg?v=2628f0c63f" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/.github-dark.svg?v=39ee5f5a40" />
+  <img alt=".github: Active, Default community health files and funding links for my repositories" width="100%" src="assets/projects/.github-light.svg?v=f428a5bbb6" />
+</picture>
+</a>
 <a href="https://github.com/Ludocius/java-how-to-program-exercises">
 <picture>
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/java-how-to-program-exercises-dark-compact.svg?v=d0800d079f" />
@@ -48,10 +56,10 @@
 
 <!-- activity:start -->
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-compact.svg?v=804179bc8a" />
-  <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg?v=08d749ac96" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=d2df1a8516" />
-  <img alt="GitHub activity this year" title="Last: closed issue #677: budget: enforce the tools/budget source-line cap with a test · Ludocius/creep · 2026-12-16 01:52 UTC" width="100%" src="assets/stats-light.svg?v=5bc3a8503d" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-compact.svg?v=d755ffb6c8" />
+  <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg?v=040d6e8f3d" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=f28655b5a1" />
+  <img alt="GitHub activity this year" title="Last: merged PR #706 · Ludocius/creep · 2026-12-16 13:19 UTC" width="100%" src="assets/stats-light.svg?v=a2ed740607" />
 </picture>
 <!-- activity:end -->
 
