@@ -4,6 +4,8 @@ import json
 import os
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
 
 from cards import esc, frame, hexagon, picture, pill, text_width, wrap, write_variants
@@ -14,25 +16,101 @@ ACTIVE_DAYS, SLOWING_DAYS = 14, 60
 STATUS_COLORS = {"Active": "#2da44e", "Slowing down": "#bf8700", "Inactive": "#8c959f", "Concluded": "#0969da"}
 START, END = "<!-- projects:start -->", "<!-- projects:end -->"
 PAD, LINE = 20, 17
+RECENT_DAYS, MAX_RECENT_PRS, MAX_TITLE = 30, 2, 90
+CONVENTIONAL_PREFIX = re.compile(r"^\w+(\([^)]*\))?!?:\s*")
+RETRIES = 3
 
-QUERY = """query($login:String!,$from:DateTime!){user(login:$login){contributionsCollection(from:$from){
-commitContributionsByRepository(maxRepositories:50){
-repository{name nameWithOwner url description isArchived isFork owner{login}}
-contributions(first:100,orderBy:{field:OCCURRED_AT,direction:DESC}){nodes{occurredAt commitCount}}}}}}"""
+REPO_FIELDS = "name nameWithOwner url description isArchived isFork owner{login}"
+# Live fields feed the generated bullets; they are optional, so a query without them is the fallback.
+RELEASE_FIELDS = "releases(first:1,orderBy:{field:CREATED_AT,direction:DESC}){totalCount nodes{tagName publishedAt}}"
+PR_CONTRIBUTIONS = """pullRequestContributionsByRepository(maxRepositories:50){repository{nameWithOwner}
+contributions(first:20,orderBy:{direction:DESC}){nodes{pullRequest{title merged mergedAt}}}}"""
 
 
-def fetch_repositories(login, token, since):
-    body = json.dumps({"query": QUERY, "variables": {"login": login, "from": since.isoformat()}})
+def build_query(live):
+    repo_fields = f"{REPO_FIELDS} {RELEASE_FIELDS}" if live else REPO_FIELDS
+    return f"""query($login:String!,$from:DateTime!){{user(login:$login){{contributionsCollection(from:$from){{
+commitContributionsByRepository(maxRepositories:50){{repository{{{repo_fields}}}
+contributions(first:100,orderBy:{{field:OCCURRED_AT,direction:DESC}}){{nodes{{occurredAt commitCount}}}}}}
+{PR_CONTRIBUTIONS if live else ""}}}}}}}"""
+
+
+def is_transient(error):
+    # 429 and 5xx clear up on their own; any other 4xx means the request itself is wrong.
+    if isinstance(error, urllib.error.HTTPError):
+        return error.code == 429 or error.code >= 500
+    return isinstance(error, (urllib.error.URLError, TimeoutError))
+
+
+def post_graphql(query, variables, token):
     request = urllib.request.Request(
         "https://api.github.com/graphql",
-        data=body.encode(),
+        data=json.dumps({"query": query, "variables": variables}).encode(),
         headers={"Authorization": f"bearer {token}", "User-Agent": "profile-project-cards"},
     )
-    with urllib.request.urlopen(request, timeout=30) as response:
-        payload = json.load(response)
-    if "errors" in payload:
-        sys.exit(f"graphql: {payload['errors']}")
-    return payload["data"]["user"]["contributionsCollection"]["commitContributionsByRepository"]
+    for attempt in range(1, RETRIES + 1):
+        try:
+            with urllib.request.urlopen(request, timeout=30) as response:
+                return json.load(response)
+        except Exception as error:
+            if attempt == RETRIES or not is_transient(error):
+                raise
+            time.sleep(2 ** attempt)
+
+
+def collection(payload):
+    # GraphQL can answer with partial data plus errors; use the data when the core list is there.
+    user = (payload.get("data") or {}).get("user")
+    if not user:
+        raise RuntimeError(f"graphql: {payload.get('errors')}")
+    if payload.get("errors"):
+        print(f"::warning::graphql partial errors: {payload['errors']}")
+    return user["contributionsCollection"]
+
+
+def fetch_collection(login, token, since):
+    variables = {"login": login, "from": since.isoformat()}
+    for live in (True, False):
+        try:
+            return collection(post_graphql(build_query(live), variables, token))
+        except Exception as error:
+            print(f"::warning::project cards {'live' if live else 'basic'} query failed: {error}")
+    return None
+
+
+def headline(title):
+    # "fix(redact): mask a secret" reads as "Mask a secret" on a card; cut long titles at a word.
+    text = CONVENTIONAL_PREFIX.sub("", title.strip())
+    text = text[:1].upper() + text[1:]
+    if len(text) <= MAX_TITLE:
+        return text
+    return text[:MAX_TITLE].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+
+
+def release_line(repo):
+    releases = repo.get("releases") or {}
+    count, nodes = releases.get("totalCount", 0), releases.get("nodes") or []
+    if not count or not nodes:
+        return None
+    published = nodes[0].get("publishedAt")
+    when = f" ({published[:10]})" if published else ""
+    return f"{count} release{'s' * (count != 1)}, latest {nodes[0]['tagName']}{when}"
+
+
+def recent_prs(collection_data, today):
+    titles = {}
+    for entry in collection_data.get("pullRequestContributionsByRepository") or []:
+        merged = [n["pullRequest"] for n in entry["contributions"]["nodes"]
+                  if n.get("pullRequest") and n["pullRequest"]["merged"] and n["pullRequest"]["mergedAt"]
+                  and (today - datetime.date.fromisoformat(n["pullRequest"]["mergedAt"][:10])).days <= RECENT_DAYS]
+        merged.sort(key=lambda pr: pr["mergedAt"], reverse=True)
+        titles[entry["repository"]["nameWithOwner"]] = [headline(pr["title"]) for pr in merged[:MAX_RECENT_PRS]]
+    return titles
+
+
+def live_highlights(repo, pr_titles):
+    release = release_line(repo)
+    return ([release] if release else []) + [f"Merged: {title}" for title in pr_titles]
 
 
 def status(repo, days_idle):
@@ -45,7 +123,7 @@ def status(repo, days_idle):
     return 2, "Inactive"
 
 
-def summarize(entry, login, today, highlights):
+def summarize(entry, login, today, highlights, pr_titles):
     repo, nodes = entry["repository"], entry["contributions"]["nodes"]
     last = datetime.date.fromisoformat(nodes[0]["occurredAt"][:10])
     recent = sum(n["commitCount"] for n in nodes
@@ -54,7 +132,8 @@ def summarize(entry, login, today, highlights):
     return {"rank": rank, "recent": recent, "status": label, "last": last.isoformat(),
             "name": repo["name"], "full": repo["nameWithOwner"], "url": repo["url"],
             "role": "Creator" if repo["owner"]["login"] == login else "Contributor",
-            "about": repo["description"] or "", "highlights": highlights.get(repo["nameWithOwner"], [])}
+            "about": repo["description"] or "", "highlights": highlights.get(repo["nameWithOwner"], []) +
+                          live_highlights(repo, pr_titles.get(repo["nameWithOwner"], []))}
 
 
 def text_lines(project, theme, width, y):
@@ -109,9 +188,14 @@ def main():
     highlights = json.load(open(profile_path, encoding="utf-8")).get("highlights", {})
     today = datetime.datetime.now(datetime.timezone.utc).date()
     since = datetime.datetime.combine(today - datetime.timedelta(days=365), datetime.time(), datetime.timezone.utc)
-    entries = [e for e in fetch_repositories(login, os.environ["GITHUB_TOKEN"], since)
+    data = fetch_collection(login, os.environ["GITHUB_TOKEN"], since)
+    if data is None:
+        print("::warning::project cards kept from the previous run")
+        return
+    pr_titles = recent_prs(data, today)
+    entries = [e for e in data["commitContributionsByRepository"]
                if e["repository"]["nameWithOwner"] not in EXCLUDED and not e["repository"]["isFork"]]
-    projects = sorted((summarize(e, login, today, highlights) for e in entries),
+    projects = sorted((summarize(e, login, today, highlights, pr_titles) for e in entries),
                       key=lambda p: (p["rank"], -p["recent"], p["full"]))
     for project in projects:
         write_variants("assets/projects", project["name"], lambda theme, width, p=project: card(p, theme, width))

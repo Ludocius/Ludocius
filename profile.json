@@ -75,7 +75,7 @@
     "Ludocius/creep": [
       "Calibrates the model per vulnerability class; a planner that never reads the scanned code.",
       "One gateway redacts secrets and logs every request; model output never runs on the host.",
-      "Eight releases up to v0.7.0, built through a developer, tester, pentester and auditor agent loop."
+      "Built through a developer, tester, pentester and auditor agent loop."
     ],
     "yeisonrestrepo/code-conductor": [
       "Brought guard enforcement and cc-* commands to Codex CLI, OpenCode and Antigravity CLI.",
