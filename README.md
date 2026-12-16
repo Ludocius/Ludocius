@@ -10,10 +10,10 @@
 <!-- projects:start -->
 <a href="https://github.com/Ludocius/creep">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/creep-dark-compact.svg?v=3de5fda89f" />
-  <source media="(max-width: 640px)" srcset="assets/projects/creep-light-compact.svg?v=6de5130b49" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/creep-dark.svg?v=c52ae6cdd5" />
-  <img alt="creep: Active, Model-agnostic CLI that finds vulnerabilities in your own code with whatever model you have, and tells you what it did not check." width="100%" src="assets/projects/creep-light.svg?v=4472a0e8b3" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/creep-dark-compact.svg?v=2d21f2278e" />
+  <source media="(max-width: 640px)" srcset="assets/projects/creep-light-compact.svg?v=4d47accce0" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/creep-dark.svg?v=7f1faeae8b" />
+  <img alt="creep: Active, Model-agnostic CLI that finds vulnerabilities in your own code with whatever model you have, and tells you what it did not check." width="100%" src="assets/projects/creep-light.svg?v=aeacde3acd" />
 </picture>
 </a>
 <a href="https://github.com/yeisonrestrepo/code-conductor">
@@ -56,10 +56,10 @@
 
 <!-- activity:start -->
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-compact.svg?v=d755ffb6c8" />
-  <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg?v=040d6e8f3d" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=f28655b5a1" />
-  <img alt="GitHub activity this year" title="Last: merged PR #706 · Ludocius/creep · 2026-12-16 13:19 UTC" width="100%" src="assets/stats-light.svg?v=a2ed740607" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-compact.svg?v=707cf4e5b6" />
+  <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg?v=9c2b8babc2" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=2dd8dc4ede" />
+  <img alt="GitHub activity this year" title="Last: closed issue #709: docs(readme): embed the 2-minute explainer video · Ludocius/creep · 2026-12-16 18:26 UTC" width="100%" src="assets/stats-light.svg?v=1b913424f0" />
 </picture>
 <!-- activity:end -->
 
