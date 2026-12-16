@@ -10,34 +10,34 @@
 <!-- projects:start -->
 <a href="https://github.com/Ludocius/creep">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/creep-dark-compact.svg" />
-  <source media="(max-width: 640px)" srcset="assets/projects/creep-light-compact.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/creep-dark.svg" />
-  <img alt="creep: Active, Model-agnostic CLI that finds vulnerabilities in your own code with whatever model you have, and tells you what it did not check." width="100%" src="assets/projects/creep-light.svg" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/creep-dark-compact.svg?v=71916e2d79" />
+  <source media="(max-width: 640px)" srcset="assets/projects/creep-light-compact.svg?v=71916e2d79" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/creep-dark.svg?v=71916e2d79" />
+  <img alt="creep: Active, Model-agnostic CLI that finds vulnerabilities in your own code with whatever model you have, and tells you what it did not check." width="100%" src="assets/projects/creep-light.svg?v=71916e2d79" />
 </picture>
 </a>
 <a href="https://github.com/yeisonrestrepo/code-conductor">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark-compact.svg" />
-  <source media="(max-width: 640px)" srcset="assets/projects/code-conductor-light-compact.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark.svg" />
-  <img alt="code-conductor: Active, A harness for AI coding agents, built for Claude Code with partial support for OpenCode, Antigravity CLI and Codex CLI: guardrails that check an agent&#x27;s commands before they run, a spec-first workflow, and project memory the next session reads." width="100%" src="assets/projects/code-conductor-light.svg" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark-compact.svg?v=0adc8a5e58" />
+  <source media="(max-width: 640px)" srcset="assets/projects/code-conductor-light-compact.svg?v=0adc8a5e58" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark.svg?v=0adc8a5e58" />
+  <img alt="code-conductor: Active, A harness for AI coding agents, built for Claude Code with partial support for OpenCode, Antigravity CLI and Codex CLI: guardrails that check an agent&#x27;s commands before they run, a spec-first workflow, and project memory the next session reads." width="100%" src="assets/projects/code-conductor-light.svg?v=0adc8a5e58" />
 </picture>
 </a>
 <a href="https://github.com/Ludocius/practice-log">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/practice-log-dark-compact.svg" />
-  <source media="(max-width: 640px)" srcset="assets/projects/practice-log-light-compact.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/practice-log-dark.svg" />
-  <img alt="practice-log: Active, Codewars and HackerRank practice, one commit per exercise" width="100%" src="assets/projects/practice-log-light.svg" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/practice-log-dark-compact.svg?v=4655d716fd" />
+  <source media="(max-width: 640px)" srcset="assets/projects/practice-log-light-compact.svg?v=4655d716fd" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/practice-log-dark.svg?v=4655d716fd" />
+  <img alt="practice-log: Active, Codewars and HackerRank practice, one commit per exercise" width="100%" src="assets/projects/practice-log-light.svg?v=4655d716fd" />
 </picture>
 </a>
 <a href="https://github.com/Ludocius/java-how-to-program-exercises">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/java-how-to-program-exercises-dark-compact.svg" />
-  <source media="(max-width: 640px)" srcset="assets/projects/java-how-to-program-exercises-light-compact.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/java-how-to-program-exercises-dark.svg" />
-  <img alt="java-how-to-program-exercises: Inactive, This repository is intended to allocate the exercises and the solution from the book: Java how to program late objects" width="100%" src="assets/projects/java-how-to-program-exercises-light.svg" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/java-how-to-program-exercises-dark-compact.svg?v=23528f4766" />
+  <source media="(max-width: 640px)" srcset="assets/projects/java-how-to-program-exercises-light-compact.svg?v=23528f4766" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/java-how-to-program-exercises-dark.svg?v=23528f4766" />
+  <img alt="java-how-to-program-exercises: Inactive, This repository is intended to allocate the exercises and the solution from the book: Java how to program late objects" width="100%" src="assets/projects/java-how-to-program-exercises-light.svg?v=23528f4766" />
 </picture>
 </a>
 
