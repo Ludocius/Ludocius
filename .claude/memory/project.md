@@ -5,13 +5,15 @@ Shared memory for the Ludocius GitHub profile repo: decisions, conventions, debt
 ## Current State
 <!-- Bounded digest, max 40 lines, each line max 200 characters. History below is append-only. -->
 - Active spec: none
-- Last checkpoint: Checkpoint [2026-12-08 16:33]
+- Last checkpoint: Checkpoint [2026-12-15 20:53]
 ### Conventions
 - Card scripts read external sites fail-open: a failing source logs `::warning::` and is skipped, the workflow must not fail.
 - HackerRank activity comes from `recent_challenges` (cursor paging); never from `submission_histories`, which lags days.
 - Exercises cell = Codewars katas completed + HackerRank challenges solved in the current year (same scope as other cells).
 - Practice mirroring lives in separate public repo `Ludocius/practice-log`, one commit per exercise, author = noreply email.
+- Fetches retry only 429/5xx/network errors (3 tries, backoff); other 4xx fail at once. Cards fall back live → basic query → keep old cards.
 ### Debt
+- practice-log `DESCRIPTION_TOKEN` secret not created yet; its repo "About" stays static until it exists.
 - HackerRank endpoints are undocumented/unofficial; they may change or block runners without notice.
 - GitHub Events API trims PR payloads (no `title`); `last_activity.py` falls back to `PR #n` only.
 - `scripts/__pycache__/cards.cpython-313.pyc` is tracked in git; do not `rm -rf scripts/__pycache__`.
@@ -56,3 +58,23 @@ Shared memory for the Ludocius GitHub profile repo: decisions, conventions, debt
 
 ### Debt / Workarounds
 - Profile README images are cached by GitHub/browser for ~5 minutes; a fresh card may need Ctrl+F5 to show new numbers.
+
+## Checkpoint [2026-12-15 20:53]
+
+### Decisions
+- practice-log issue #1 closed (`a52e545`): `actions/checkout` pinned by SHA `fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5` (verified against the `v5` tag) and the HackerRank cursor URL-encoded with `urllib.parse.quote(cursor, safe="")`.
+- practice-log: README stats block (`<!-- stats:start/end -->`) and repo "About" description are rebuilt from `log.json` on each sync, never from a live API, so they survive both sites being down.
+- practice-log "About" update is best-effort and needs a `DESCRIPTION_TOKEN` secret (fine-grained, Administration: write); GITHUB_TOKEN cannot edit repo settings. Without it the sync only logs a message.
+- "Project description" in the user's sense means the profile project cards (`scripts/project_cards.py`), not the repo About field; first attempt misread it.
+- Project cards (`a80e1ee`): live bullets generated in the same GraphQL query — release count + latest tag/date, and up to 2 of the owner's PRs merged in the last 30 days ("Merged: <title>"). User chose releases + PRs over PRs-only or releases-only.
+- Hand-written `profile.json` highlights stay for timeless "what it does" bullets only; the stale "Eight releases up to v0.7.0" bullet was dropped (creep was already at v0.10.1).
+
+### Conventions
+- External fetches retry only transient errors (429, 5xx, URLError, timeout) 3 times with 2s/4s backoff; other 4xx fail at once.
+- Project cards degrade in steps: live query → basic query (no live bullets) → keep previous cards with `::warning::`; the workflow never goes red on API errors. GraphQL partial errors with `data.user` present are used with a warning.
+- PR titles on cards drop the conventional-commit prefix (`fix(scope)!:`), get a capital first letter and are cut at a word boundary at 90 chars.
+
+### Debt / Workarounds
+- `DESCRIPTION_TOKEN` secret is not created yet in practice-log, so its "About" description is still static.
+- `recent_prs` reads only the first 20 PR contributions per repo for the year (DESC); enough for 2 bullets in 30 days.
+- Card generator must run without `python -I`: it imports the sibling `cards` module from `scripts/`.
