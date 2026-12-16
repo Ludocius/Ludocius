@@ -51,7 +51,7 @@
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-compact.svg" />
   <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
-  <img alt="GitHub activity this year" title="Last: merged PR #672 · Ludocius/creep · 2026-12-15 04:30 UTC" width="100%" src="assets/stats-light.svg" />
+  <img alt="GitHub activity this year" title="Last: labeled PR #700 · Ludocius/creep · 2026-12-16 01:19 UTC" width="100%" src="assets/stats-light.svg" />
 </picture>
 <!-- activity:end -->
 
