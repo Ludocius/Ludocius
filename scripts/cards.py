@@ -1,5 +1,6 @@
 """Shared drawing pieces for the profile's Codewars-style SVG cards."""
 import html
+import hashlib
 import os
 
 THEMES = {
@@ -62,23 +63,34 @@ def frame(width, height, theme, body, label):
 
 
 def write_variants(out_dir, name, draw):
-    """draw(theme, width) returns SVG text; writes every theme and width variant."""
+    """draw(theme, width) returns SVG text; writes every theme and width variant.
+
+    Returns a short hash of all variants, which changes only when a card's content does.
+    """
     os.makedirs(out_dir, exist_ok=True)
+    digest = hashlib.sha256()
     for theme_name, theme in THEMES.items():
         for suffix, width in WIDTHS.items():
+            svg = draw(theme, width)
+            digest.update(svg.encode())
             path = os.path.join(out_dir, f"{name}-{theme_name}{suffix}.svg")
             with open(path, "w", encoding="utf-8") as card:
-                card.write(draw(theme, width))
+                card.write(svg)
+    return digest.hexdigest()[:10]
 
 
-def picture(path_prefix, alt, title="", link=""):
-    """Responsive, theme-aware <picture> markup for a card written by write_variants."""
+def picture(path_prefix, alt, title="", link="", version=""):
+    """Responsive, theme-aware <picture> markup for a card written by write_variants.
+
+    version (write_variants' hash) gives each new card a new URL, so no cache serves a stale image.
+    """
     hover = f' title="{esc(title)}"' if title else ""
+    query = f"?v={version}" if version else ""
     tag = (f'<picture>\n'
            f'  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" '
-           f'srcset="{path_prefix}-dark-compact.svg" />\n'
-           f'  <source media="(max-width: 640px)" srcset="{path_prefix}-light-compact.svg" />\n'
-           f'  <source media="(prefers-color-scheme: dark)" srcset="{path_prefix}-dark.svg" />\n'
-           f'  <img alt="{esc(alt)}"{hover} width="100%" src="{path_prefix}-light.svg" />\n'
+           f'srcset="{path_prefix}-dark-compact.svg{query}" />\n'
+           f'  <source media="(max-width: 640px)" srcset="{path_prefix}-light-compact.svg{query}" />\n'
+           f'  <source media="(prefers-color-scheme: dark)" srcset="{path_prefix}-dark.svg{query}" />\n'
+           f'  <img alt="{esc(alt)}"{hover} width="100%" src="{path_prefix}-light.svg{query}" />\n'
            f'</picture>')
     return f'<a href="{esc(link)}">\n{tag}\n</a>' if link else tag
