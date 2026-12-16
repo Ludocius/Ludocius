@@ -5,13 +5,14 @@ Shared memory for the Ludocius GitHub profile repo: decisions, conventions, debt
 ## Current State
 <!-- Bounded digest, max 40 lines, each line max 200 characters. History below is append-only. -->
 - Active spec: none
-- Last checkpoint: Checkpoint [2026-12-15 20:53]
+- Last checkpoint: Checkpoint [2026-12-15 20:57]
 ### Conventions
 - Card scripts read external sites fail-open: a failing source logs `::warning::` and is skipped, the workflow must not fail.
 - HackerRank activity comes from `recent_challenges` (cursor paging); never from `submission_histories`, which lags days.
 - Exercises cell = Codewars katas completed + HackerRank challenges solved in the current year (same scope as other cells).
 - Practice mirroring lives in separate public repo `Ludocius/practice-log`, one commit per exercise, author = noreply email.
 - Fetches retry only 429/5xx/network errors (3 tries, backoff); other 4xx fail at once. Cards fall back live → basic query → keep old cards.
+- Project card URLs end in `?v=<content hash>` from `write_variants`; new cards needing fresh display pass it as `picture(version=...)`.
 ### Debt
 - practice-log `DESCRIPTION_TOKEN` secret not created yet; its repo "About" stays static until it exists.
 - HackerRank endpoints are undocumented/unofficial; they may change or block runners without notice.
@@ -19,6 +20,8 @@ Shared memory for the Ludocius GitHub profile repo: decisions, conventions, debt
 - `scripts/__pycache__/cards.cpython-313.pyc` is tracked in git; do not `rm -rf scripts/__pycache__`.
 - `actions/checkout@v4` triggers a Node 20 deprecation warning in both repos; bump to v5 later. (Resolved 2026-12-08: v5.)
 - README card images are cached ~5 min; use Ctrl+F5 before assuming a card did not update.
+- Only project cards are versioned; profile, stats and last-activity card URLs can still show a cached image.
+- Local `py_compile` dirties the tracked `cards.cpython-313.pyc`; `git checkout --` it before `git pull --rebase`.
 <!-- end current state -->
 
 ## Checkpoint [2026-12-08 16:30]
@@ -78,3 +81,18 @@ Shared memory for the Ludocius GitHub profile repo: decisions, conventions, debt
 - `DESCRIPTION_TOKEN` secret is not created yet in practice-log, so its "About" description is still static.
 - `recent_prs` reads only the first 20 PR contributions per repo for the year (DESC); enough for 2 bullets in 30 days.
 - Card generator must run without `python -I`: it imports the sibling `cards` module from `scripts/`.
+
+## Checkpoint [2026-12-15 20:57]
+
+### Decisions
+- Project card URLs carry `?v=<hash>` (`9f64024`): `write_variants` returns the first 10 hex of a SHA-256 over all SVG variants and `picture(..., version=)` appends it to every src/srcset.
+- Content hash chosen over a timestamp so unchanged cards keep the same URL and the hourly job does not churn the README; verified stable across two consecutive runs.
+- Verified GitHub keeps the query string when rewriting relative images to `/raw/master/...svg?v=...`, and that URL serves the fresh card.
+- Scope limited to project cards; profile, stats and last-activity cards still use plain URLs.
+
+### Conventions
+- New card images that must show fresh data pass `write_variants`' return value as `picture(version=...)`.
+
+### Debt / Workarounds
+- Profile, stats and last-activity card URLs are not versioned yet, so they can still show a cached image for ~5 min.
+- Running `py_compile` locally rewrites the tracked `scripts/__pycache__/cards.cpython-313.pyc` and blocks `git pull --rebase`; restore it with `git checkout --` before pulling.
