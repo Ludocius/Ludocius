@@ -1,8 +1,8 @@
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-compact.svg?v=b823c1dca2" />
-  <source media="(max-width: 640px)" srcset="assets/hero-light-compact.svg?v=68e9647ee3" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=c1d1379cb9" />
-  <img alt="Luis Fernando Pinzon Marroquin, AI Software Engineer · Bogotá, Colombia. Five-plus years building backend systems in Java across tech consulting, fintech and e-commerce: Accenture, Lulo Bank, Mercado Libre, CI&amp;T and Lean Tech. Since 2026 I also build open-source AI security and agent governance tooling, developed with spec-driven development and AI agents." width="100%" src="assets/hero-light.svg?v=b5597fd27e" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-compact.svg?v=c3828be81d" />
+  <source media="(max-width: 640px)" srcset="assets/hero-light-compact.svg?v=ef01b0aae3" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=5c2feabdea" />
+  <img alt="Luis Fernando Pinzon Marroquin, AI Software Engineer · Bogotá, Colombia. Five-plus years building backend systems in Java across tech consulting, fintech and e-commerce: Accenture, Lulo Bank, Mercado Libre, CI&amp;T and Lean Tech. Since 2026 I also build open-source AI security and agent governance tooling, developed with spec-driven development and AI agents." width="100%" src="assets/hero-light.svg?v=c81fcc2420" />
 </picture>
 
 ## Projects
@@ -10,34 +10,34 @@
 <!-- projects:start -->
 <a href="https://github.com/Ludocius/creep">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/creep-dark-compact.svg?v=1311f398c2" />
-  <source media="(max-width: 640px)" srcset="assets/projects/creep-light-compact.svg?v=fbf220fe68" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/creep-dark.svg?v=2e94a61208" />
-  <img alt="creep: Active, Model-agnostic CLI that finds vulnerabilities in your own code with whatever model you have, and tells you what it did not check." width="100%" src="assets/projects/creep-light.svg?v=4ef06df165" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/creep-dark-compact.svg?v=b2874c4ec0" />
+  <source media="(max-width: 640px)" srcset="assets/projects/creep-light-compact.svg?v=93f89a2a2b" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/creep-dark.svg?v=52077ab7d8" />
+  <img alt="creep: Active, Model-agnostic CLI that finds vulnerabilities in your own code with whatever model you have, and tells you what it did not check." width="100%" src="assets/projects/creep-light.svg?v=64f635d94a" />
 </picture>
 </a>
 <a href="https://github.com/yeisonrestrepo/code-conductor">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark-compact.svg?v=05b5061235" />
-  <source media="(max-width: 640px)" srcset="assets/projects/code-conductor-light-compact.svg?v=6c6ce0f58d" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark.svg?v=9922f43bba" />
-  <img alt="code-conductor: Active, A harness for AI coding agents, built for Claude Code with partial support for OpenCode, Antigravity CLI and Codex CLI: guardrails that check an agent&#x27;s commands before they run, a spec-first workflow, and project memory the next session reads." width="100%" src="assets/projects/code-conductor-light.svg?v=eee80a617e" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark-compact.svg?v=807ccbafca" />
+  <source media="(max-width: 640px)" srcset="assets/projects/code-conductor-light-compact.svg?v=67638dbee6" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark.svg?v=150895f764" />
+  <img alt="code-conductor: Active, A harness for AI coding agents, built for Claude Code with partial support for OpenCode, Antigravity CLI and Codex CLI: guardrails that check an agent&#x27;s commands before they run, a spec-first workflow, and project memory the next session reads." width="100%" src="assets/projects/code-conductor-light.svg?v=f4993725ca" />
 </picture>
 </a>
 <a href="https://github.com/Ludocius/practice-log">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/practice-log-dark-compact.svg?v=6b6642a02c" />
-  <source media="(max-width: 640px)" srcset="assets/projects/practice-log-light-compact.svg?v=74af1b92ee" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/practice-log-dark.svg?v=5876bfab44" />
-  <img alt="practice-log: Active, Codewars and HackerRank practice, one commit per exercise" width="100%" src="assets/projects/practice-log-light.svg?v=354cc092da" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/practice-log-dark-compact.svg?v=f3340e3fc0" />
+  <source media="(max-width: 640px)" srcset="assets/projects/practice-log-light-compact.svg?v=3e081267c7" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/practice-log-dark.svg?v=50b26e84de" />
+  <img alt="practice-log: Active, Codewars and HackerRank practice, one commit per exercise" width="100%" src="assets/projects/practice-log-light.svg?v=87b416c639" />
 </picture>
 </a>
 <a href="https://github.com/Ludocius/java-how-to-program-exercises">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/java-how-to-program-exercises-dark-compact.svg?v=bbd7f4bca9" />
-  <source media="(max-width: 640px)" srcset="assets/projects/java-how-to-program-exercises-light-compact.svg?v=8a599c6291" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/java-how-to-program-exercises-dark.svg?v=d3a5598a8a" />
-  <img alt="java-how-to-program-exercises: Inactive, This repository is intended to allocate the exercises and the solution from the book: Java how to program late objects" width="100%" src="assets/projects/java-how-to-program-exercises-light.svg?v=699631ed17" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/java-how-to-program-exercises-dark-compact.svg?v=d0800d079f" />
+  <source media="(max-width: 640px)" srcset="assets/projects/java-how-to-program-exercises-light-compact.svg?v=9ea6e1ebe8" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/java-how-to-program-exercises-dark.svg?v=5ed710915d" />
+  <img alt="java-how-to-program-exercises: Inactive, This repository is intended to allocate the exercises and the solution from the book: Java how to program late objects" width="100%" src="assets/projects/java-how-to-program-exercises-light.svg?v=101f5c30ce" />
 </picture>
 </a>
 
@@ -48,28 +48,28 @@
 
 <!-- activity:start -->
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-compact.svg?v=9d10e3f7d0" />
-  <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg?v=05afd3153b" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=eaf01e9853" />
-  <img alt="GitHub activity this year" title="Last: closed issue #677: budget: enforce the tools/budget source-line cap with a test · Ludocius/creep · 2026-12-16 01:52 UTC" width="100%" src="assets/stats-light.svg?v=6ce86c6b0b" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-compact.svg?v=804179bc8a" />
+  <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg?v=08d749ac96" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=d2df1a8516" />
+  <img alt="GitHub activity this year" title="Last: closed issue #677: budget: enforce the tools/budget source-line cap with a test · Ludocius/creep · 2026-12-16 01:52 UTC" width="100%" src="assets/stats-light.svg?v=5bc3a8503d" />
 </picture>
 <!-- activity:end -->
 
 ## Stack
 
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stack-dark-compact.svg?v=f404f0dd24" />
-  <source media="(max-width: 640px)" srcset="assets/stack-light-compact.svg?v=f73bf07d26" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=5f270d0cf9" />
-  <img alt="Stack: Backend: Java, Spring Boot, Vavr, Reactor, Kotlin, Python, Django; Architecture: Clean, Hexagonal, Event-driven, CQRS, REST; Cloud: AWS serverless, RDS, EC2, GCP, Azure; CI/CD: Jenkins, GitHub Actions, Azure DevOps, CircleCI, Tekton, Docker, Kubernetes; Data: PostgreSQL, MySQL, Oracle SQL, DynamoDB, MongoDB, Kafka, Redis; AI-assisted: Claude Code, GitHub Copilot, OpenCode, AI agents, Prompt engineering" width="100%" src="assets/stack-light.svg?v=f4e6e5f889" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stack-dark-compact.svg?v=103d119b8d" />
+  <source media="(max-width: 640px)" srcset="assets/stack-light-compact.svg?v=871c54c064" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=659612b07c" />
+  <img alt="Stack: Backend: Java, Spring Boot, Vavr, Reactor, Kotlin, Python, Django; Architecture: Clean, Hexagonal, Event-driven, CQRS, REST; Cloud: AWS serverless, RDS, EC2, GCP, Azure; CI/CD: Jenkins, GitHub Actions, Azure DevOps, CircleCI, Tekton, Docker, Kubernetes; Data: PostgreSQL, MySQL, Oracle SQL, DynamoDB, MongoDB, Kafka, Redis; AI-assisted: Claude Code, GitHub Copilot, OpenCode, AI agents, Prompt engineering" width="100%" src="assets/stack-light.svg?v=1504de95d9" />
 </picture>
 
 ## Links
 
-<a href="https://www.linkedin.com/in/luisfermarroquin/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg?v=f989b2806d" /><img alt="LinkedIn" height="44" src="assets/link-linkedin-light.svg?v=cfba19656b" /></picture></a>
-<a href="https://www.codewars.com/users/Ludocius"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-codewars-dark.svg?v=448878a7ad" /><img alt="Codewars" height="44" src="assets/link-codewars-light.svg?v=a62e2ff9df" /></picture></a>
-<a href="https://www.hackerrank.com/profile/Ludocius"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-hackerrank-dark.svg?v=aefbad9279" /><img alt="HackerRank" height="44" src="assets/link-hackerrank-light.svg?v=10a88bb5cd" /></picture></a>
-<a href="https://www.coursera.org/user/9f6be8385667b5184b46bcaf4a8427d3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-coursera-dark.svg?v=19b5810eb2" /><img alt="Coursera" height="44" src="assets/link-coursera-light.svg?v=1a7d1090d4" /></picture></a>
+<a href="https://www.linkedin.com/in/luisfermarroquin/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg?v=b945ac20f4" /><img alt="LinkedIn" height="44" src="assets/link-linkedin-light.svg?v=4c79c249e9" /></picture></a>
+<a href="https://www.codewars.com/users/Ludocius"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-codewars-dark.svg?v=d767c57656" /><img alt="Codewars" height="44" src="assets/link-codewars-light.svg?v=76bf21f784" /></picture></a>
+<a href="https://www.hackerrank.com/profile/Ludocius"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-hackerrank-dark.svg?v=e3fe080c12" /><img alt="HackerRank" height="44" src="assets/link-hackerrank-light.svg?v=39733cd740" /></picture></a>
+<a href="https://www.coursera.org/user/9f6be8385667b5184b46bcaf4a8427d3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-coursera-dark.svg?v=106febebac" /><img alt="Coursera" height="44" src="assets/link-coursera-light.svg?v=18381888a1" /></picture></a>
 
 ---
 
