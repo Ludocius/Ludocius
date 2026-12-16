@@ -5,23 +5,19 @@ Shared memory for the Ludocius GitHub profile repo: decisions, conventions, debt
 ## Current State
 <!-- Bounded digest, max 40 lines, each line max 200 characters. History below is append-only. -->
 - Active spec: none
-- Last checkpoint: Checkpoint [2026-12-15 20:57]
+- Last checkpoint: Checkpoint [2026-12-15 21:03]
 ### Conventions
 - Card scripts read external sites fail-open: a failing source logs `::warning::` and is skipped, the workflow must not fail.
 - HackerRank activity comes from `recent_challenges` (cursor paging); never from `submission_histories`, which lags days.
 - Exercises cell = Codewars katas completed + HackerRank challenges solved in the current year (same scope as other cells).
 - Practice mirroring lives in separate public repo `Ludocius/practice-log`, one commit per exercise, author = noreply email.
 - Fetches retry only 429/5xx/network errors (3 tries, backoff); other 4xx fail at once. Cards fall back live → basic query → keep old cards.
-- Project card URLs end in `?v=<content hash>` from `write_variants`; new cards needing fresh display pass it as `picture(version=...)`.
+- `scripts/version_assets.py` runs last and stamps every README `assets/*.svg` with `?v=<content hash>`; new images need no extra work.
 ### Debt
 - practice-log `DESCRIPTION_TOKEN` secret not created yet; its repo "About" stays static until it exists.
 - HackerRank endpoints are undocumented/unofficial; they may change or block runners without notice.
 - GitHub Events API trims PR payloads (no `title`); `last_activity.py` falls back to `PR #n` only.
-- `scripts/__pycache__/cards.cpython-313.pyc` is tracked in git; do not `rm -rf scripts/__pycache__`.
 - `actions/checkout@v4` triggers a Node 20 deprecation warning in both repos; bump to v5 later. (Resolved 2026-12-08: v5.)
-- README card images are cached ~5 min; use Ctrl+F5 before assuming a card did not update.
-- Only project cards are versioned; profile, stats and last-activity card URLs can still show a cached image.
-- Local `py_compile` dirties the tracked `cards.cpython-313.pyc`; `git checkout --` it before `git pull --rebase`.
 <!-- end current state -->
 
 ## Checkpoint [2026-12-08 16:30]
@@ -96,3 +92,18 @@ Shared memory for the Ludocius GitHub profile repo: decisions, conventions, debt
 ### Debt / Workarounds
 - Profile, stats and last-activity card URLs are not versioned yet, so they can still show a cached image for ~5 min.
 - Running `py_compile` locally rewrites the tracked `scripts/__pycache__/cards.cpython-313.pyc` and blocks `git pull --rebase`; restore it with `git checkout --` before pulling.
+
+## Checkpoint [2026-12-15 21:03]
+
+### Decisions
+- Resolved debt "only project cards are versioned" (`f134c61`): `scripts/version_assets.py` runs last in `stats-card.yml` and stamps every `assets/*.svg` the README embeds with `?v=<sha256[:10]>`.
+- The per-project hash in `cards.py`/`project_cards.py` (`9f64024`) was reverted in favour of that single README-wide step; `picture(version=...)` no longer exists.
+- Resolved debt "tracked .pyc dirties the tree": `scripts/__pycache__/cards.cpython-313.pyc` untracked and `__pycache__/` added to `.gitignore`.
+- Verified on the live profile: 0 unversioned asset URLs; run 49697457720 succeeded.
+
+### Conventions
+- Any new image the README embeds under `assets/` is versioned automatically by `version_assets.py`; no per-script work needed.
+
+### Debt / Workarounds
+- A missing asset referenced in the README is left unversioned with a `::warning::` instead of failing the job.
+- Local renders on Windows write CRLF SVGs, so local hashes differ from CI ones; only CI output is committed.
