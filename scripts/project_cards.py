@@ -179,7 +179,7 @@ def readme_block(projects):
     note = (f"<sub>Updated hourly. Active: commits in the last {ACTIVE_DAYS} days; slowing down: last "
             f"{SLOWING_DAYS} days; inactive: older; concluded: archived repository.</sub>")
     cards = [picture(f'assets/projects/{p["name"]}', f'{p["name"]}: {p["status"]}, {p["about"]}',
-                     link=p["url"], version=p["version"]) for p in projects]
+                     link=p["url"]) for p in projects]
     return "\n".join([START] + cards + ["", note, END])
 
 
@@ -198,8 +198,7 @@ def main():
     projects = sorted((summarize(e, login, today, highlights, pr_titles) for e in entries),
                       key=lambda p: (p["rank"], -p["recent"], p["full"]))
     for project in projects:
-        project["version"] = write_variants("assets/projects", project["name"],
-                                            lambda theme, width, p=project: card(p, theme, width))
+        write_variants("assets/projects", project["name"], lambda theme, width, p=project: card(p, theme, width))
     text = open(readme, encoding="utf-8").read()
     block = readme_block(projects)
     updated = re.sub(re.escape(START) + r".*?" + re.escape(END), lambda _: block, text, flags=re.S)
