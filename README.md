@@ -59,7 +59,7 @@
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-compact.svg?v=f4491a3606" />
   <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg?v=4a41c6c7ec" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=b19eafad1a" />
-  <img alt="GitHub activity this year" title="Last: merged PR #713 · Ludocius/creep · 2026-12-17 01:24 UTC" width="100%" src="assets/stats-light.svg?v=0b8942f385" />
+  <img alt="GitHub activity this year" title="Last: pushed to main · Ludocius/creep · 2026-12-17 01:24 UTC" width="100%" src="assets/stats-light.svg?v=0b8942f385" />
 </picture>
 <!-- activity:end -->
 
