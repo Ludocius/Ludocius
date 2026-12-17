@@ -10,10 +10,10 @@
 <!-- projects:start -->
 <a href="https://github.com/Ludocius/creep">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/creep-dark-compact.svg?v=2d21f2278e" />
-  <source media="(max-width: 640px)" srcset="assets/projects/creep-light-compact.svg?v=4d47accce0" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/creep-dark.svg?v=7f1faeae8b" />
-  <img alt="creep: Active, Model-agnostic CLI that finds vulnerabilities in your own code with whatever model you have, and tells you what it did not check." width="100%" src="assets/projects/creep-light.svg?v=aeacde3acd" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/creep-dark-compact.svg?v=fd3dfb2283" />
+  <source media="(max-width: 640px)" srcset="assets/projects/creep-light-compact.svg?v=029c2952aa" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/creep-dark.svg?v=e30938a583" />
+  <img alt="creep: Active, Model-agnostic CLI that finds vulnerabilities in your own code with whatever model you have, and tells you what it did not check." width="100%" src="assets/projects/creep-light.svg?v=bca93cf320" />
 </picture>
 </a>
 <a href="https://github.com/yeisonrestrepo/code-conductor">
@@ -26,26 +26,26 @@
 </a>
 <a href="https://github.com/Ludocius/practice-log">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/practice-log-dark-compact.svg?v=f3340e3fc0" />
-  <source media="(max-width: 640px)" srcset="assets/projects/practice-log-light-compact.svg?v=3e081267c7" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/practice-log-dark.svg?v=50b26e84de" />
-  <img alt="practice-log: Active, Codewars and HackerRank practice, one commit per exercise" width="100%" src="assets/projects/practice-log-light.svg?v=87b416c639" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/practice-log-dark-compact.svg?v=a782fc8604" />
+  <source media="(max-width: 640px)" srcset="assets/projects/practice-log-light-compact.svg?v=55dc66d96b" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/practice-log-dark.svg?v=67b4f535d8" />
+  <img alt="practice-log: Active, Codewars and HackerRank practice, one commit per exercise" width="100%" src="assets/projects/practice-log-light.svg?v=c6d0e20176" />
 </picture>
 </a>
 <a href="https://github.com/Ludocius/.github">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/.github-dark-compact.svg?v=fc967da0dc" />
-  <source media="(max-width: 640px)" srcset="assets/projects/.github-light-compact.svg?v=2628f0c63f" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/.github-dark.svg?v=39ee5f5a40" />
-  <img alt=".github: Active, Default community health files and funding links for my repositories" width="100%" src="assets/projects/.github-light.svg?v=f428a5bbb6" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/.github-dark-compact.svg?v=6dee55d49d" />
+  <source media="(max-width: 640px)" srcset="assets/projects/.github-light-compact.svg?v=1f770a8daf" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/.github-dark.svg?v=fb4745c3d1" />
+  <img alt=".github: Active, Default community health files and funding links for my repositories" width="100%" src="assets/projects/.github-light.svg?v=f46913c90a" />
 </picture>
 </a>
 <a href="https://github.com/Ludocius/java-how-to-program-exercises">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/java-how-to-program-exercises-dark-compact.svg?v=d0800d079f" />
-  <source media="(max-width: 640px)" srcset="assets/projects/java-how-to-program-exercises-light-compact.svg?v=9ea6e1ebe8" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/java-how-to-program-exercises-dark.svg?v=5ed710915d" />
-  <img alt="java-how-to-program-exercises: Inactive, This repository is intended to allocate the exercises and the solution from the book: Java how to program late objects" width="100%" src="assets/projects/java-how-to-program-exercises-light.svg?v=101f5c30ce" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/java-how-to-program-exercises-dark-compact.svg?v=a32ea37b9d" />
+  <source media="(max-width: 640px)" srcset="assets/projects/java-how-to-program-exercises-light-compact.svg?v=03f4b10f38" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/java-how-to-program-exercises-dark.svg?v=c372ada42a" />
+  <img alt="java-how-to-program-exercises: Active, This repository is intended to allocate the exercises and the solution from the book: Java how to program late objects" width="100%" src="assets/projects/java-how-to-program-exercises-light.svg?v=4de3dfd899" />
 </picture>
 </a>
 
@@ -56,10 +56,10 @@
 
 <!-- activity:start -->
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-compact.svg?v=707cf4e5b6" />
-  <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg?v=9c2b8babc2" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=2dd8dc4ede" />
-  <img alt="GitHub activity this year" title="Last: closed issue #709: docs(readme): embed the 2-minute explainer video · Ludocius/creep · 2026-12-16 18:26 UTC" width="100%" src="assets/stats-light.svg?v=1b913424f0" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-compact.svg?v=f4491a3606" />
+  <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg?v=4a41c6c7ec" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=b19eafad1a" />
+  <img alt="GitHub activity this year" title="Last: merged PR #713 · Ludocius/creep · 2026-12-17 01:24 UTC" width="100%" src="assets/stats-light.svg?v=0b8942f385" />
 </picture>
 <!-- activity:end -->
 
