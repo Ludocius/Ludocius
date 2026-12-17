@@ -10,18 +10,18 @@
 <!-- projects:start -->
 <a href="https://github.com/Ludocius/creep">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/creep-dark-compact.svg?v=fd3dfb2283" />
-  <source media="(max-width: 640px)" srcset="assets/projects/creep-light-compact.svg?v=029c2952aa" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/creep-dark.svg?v=e30938a583" />
-  <img alt="creep: Active, Model-agnostic CLI that finds vulnerabilities in your own code with whatever model you have, and tells you what it did not check." width="100%" src="assets/projects/creep-light.svg?v=bca93cf320" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/creep-dark-compact.svg?v=d697a8b7d5" />
+  <source media="(max-width: 640px)" srcset="assets/projects/creep-light-compact.svg?v=6c5e3319f0" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/creep-dark.svg?v=f2ce9a6f1a" />
+  <img alt="creep: Active, Model-agnostic CLI that finds vulnerabilities in your own code with whatever model you have, and tells you what it did not check." width="100%" src="assets/projects/creep-light.svg?v=4131c30231" />
 </picture>
 </a>
 <a href="https://github.com/yeisonrestrepo/code-conductor">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark-compact.svg?v=8f0fa39f26" />
-  <source media="(max-width: 640px)" srcset="assets/projects/code-conductor-light-compact.svg?v=8f67e14d0c" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark.svg?v=68506be4b6" />
-  <img alt="code-conductor: Active, A harness for AI coding agents, built for Claude Code with partial support for OpenCode, Antigravity CLI and Codex CLI: guardrails that check an agent&#x27;s commands before they run, a spec-first workflow, and project memory the next session reads." width="100%" src="assets/projects/code-conductor-light.svg?v=875e148874" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark-compact.svg?v=75aa617db8" />
+  <source media="(max-width: 640px)" srcset="assets/projects/code-conductor-light-compact.svg?v=70faa02bfc" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark.svg?v=1185fb1a97" />
+  <img alt="code-conductor: Active, A harness for AI coding agents, built for Claude Code with partial support for OpenCode, Antigravity CLI and Codex CLI: guardrails that check an agent&#x27;s commands before they run, a spec-first workflow, and project memory the next session reads." width="100%" src="assets/projects/code-conductor-light.svg?v=776502997c" />
 </picture>
 </a>
 <a href="https://github.com/Ludocius/practice-log">
@@ -56,10 +56,10 @@
 
 <!-- activity:start -->
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-compact.svg?v=2cf763e31b" />
-  <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg?v=19715fc096" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=c1b1b51cfb" />
-  <img alt="GitHub activity this year" title="Last: commented on #499: fix: the Codex install writes AGENTS.md, the file Codex reads [BUG-11… · yeisonrestrepo/code-conductor · 2026-12-17 16:04 UTC" width="100%" src="assets/stats-light.svg?v=cc85d6a462" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-compact.svg?v=9a274ab8b9" />
+  <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg?v=983b3581a3" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=2bf053f103" />
+  <img alt="GitHub activity this year" title="Last: closed issue #715: fix(cli): --stats counts a request refused by the gateway (no consent… · Ludocius/creep · 2026-12-17 21:13 UTC" width="100%" src="assets/stats-light.svg?v=3a26dc3214" />
 </picture>
 <!-- activity:end -->
 
