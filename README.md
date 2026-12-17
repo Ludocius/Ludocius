@@ -18,10 +18,10 @@
 </a>
 <a href="https://github.com/yeisonrestrepo/code-conductor">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark-compact.svg?v=807ccbafca" />
-  <source media="(max-width: 640px)" srcset="assets/projects/code-conductor-light-compact.svg?v=67638dbee6" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark.svg?v=150895f764" />
-  <img alt="code-conductor: Active, A harness for AI coding agents, built for Claude Code with partial support for OpenCode, Antigravity CLI and Codex CLI: guardrails that check an agent&#x27;s commands before they run, a spec-first workflow, and project memory the next session reads." width="100%" src="assets/projects/code-conductor-light.svg?v=f4993725ca" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark-compact.svg?v=8f0fa39f26" />
+  <source media="(max-width: 640px)" srcset="assets/projects/code-conductor-light-compact.svg?v=8f67e14d0c" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark.svg?v=68506be4b6" />
+  <img alt="code-conductor: Active, A harness for AI coding agents, built for Claude Code with partial support for OpenCode, Antigravity CLI and Codex CLI: guardrails that check an agent&#x27;s commands before they run, a spec-first workflow, and project memory the next session reads." width="100%" src="assets/projects/code-conductor-light.svg?v=875e148874" />
 </picture>
 </a>
 <a href="https://github.com/Ludocius/practice-log">
@@ -56,10 +56,10 @@
 
 <!-- activity:start -->
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-compact.svg?v=f4491a3606" />
-  <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg?v=4a41c6c7ec" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=b19eafad1a" />
-  <img alt="GitHub activity this year" title="Last: pushed to main · Ludocius/creep · 2026-12-17 01:24 UTC" width="100%" src="assets/stats-light.svg?v=0b8942f385" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-compact.svg?v=2cf763e31b" />
+  <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg?v=19715fc096" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=c1b1b51cfb" />
+  <img alt="GitHub activity this year" title="Last: commented on #499: fix: the Codex install writes AGENTS.md, the file Codex reads [BUG-11… · yeisonrestrepo/code-conductor · 2026-12-17 16:04 UTC" width="100%" src="assets/stats-light.svg?v=cc85d6a462" />
 </picture>
 <!-- activity:end -->
 
