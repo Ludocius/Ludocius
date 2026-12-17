@@ -1,2 +1,5 @@
 .idea/
 __pycache__/
+
+# Claude Code's per-user permission rules can hold credentials typed into commands: never commit them
+**/.claude/settings.local.json*
