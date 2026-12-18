@@ -5,7 +5,7 @@ Shared memory for the Ludocius GitHub profile repo: decisions, conventions, debt
 ## Current State
 <!-- Bounded digest, max 40 lines, each line max 200 characters. History below is append-only. -->
 - Active spec: none
-- Last checkpoint: Checkpoint [2026-12-15 21:03]
+- Last checkpoint: Checkpoint [2026-12-17 23:50]
 ### Conventions
 - Card scripts read external sites fail-open: a failing source logs `::warning::` and is skipped, the workflow must not fail.
 - HackerRank activity comes from `recent_challenges` (cursor paging); never from `submission_histories`, which lags days.
@@ -13,7 +13,9 @@ Shared memory for the Ludocius GitHub profile repo: decisions, conventions, debt
 - Practice mirroring lives in separate public repo `Ludocius/practice-log`, one commit per exercise, author = noreply email.
 - Fetches retry only 429/5xx/network errors (3 tries, backoff); other 4xx fail at once. Cards fall back live → basic query → keep old cards.
 - `scripts/version_assets.py` runs last and stamps every README `assets/*.svg` with `?v=<content hash>`; new images need no extra work.
+- Manual refresh order: `sync.yml` in practice-log first, then `stats-card.yml` in Ludocius. Compare `completedAt` with the last run before suspecting a bug.
 ### Debt
+- GitHub delays or drops hourly cron runs (real gaps 3-27 h), so solves show late but are not lost; the "Updated hourly" notes overstate it.
 - practice-log `DESCRIPTION_TOKEN` secret not created yet; its repo "About" stays static until it exists.
 - HackerRank endpoints are undocumented/unofficial; they may change or block runners without notice.
 - GitHub Events API trims PR payloads (no `title`); `last_activity.py` falls back to `PR #n` only.
@@ -107,3 +109,16 @@ Shared memory for the Ludocius GitHub profile repo: decisions, conventions, debt
 ### Debt / Workarounds
 - A missing asset referenced in the README is left unversioned with a `::warning::` instead of failing the job.
 - Local renders on Windows write CRLF SVGs, so local hashes differ from CI ones; only CI output is committed.
+
+## Checkpoint [2026-12-17 23:50]
+
+### Decisions
+- "Kata solved but not showing" was schedule lag, not a bug: solved 02:49 UTC, last sync 00:42 UTC. A manual run recorded it (practice-log `edbc918`); exercises went from 21 to 22. No code changed.
+
+### Conventions
+- To refresh at once, run `sync.yml` in practice-log first and, when it ends, `stats-card.yml` in Ludocius, so the cards see the new commit.
+- Diagnose a missing exercise by comparing its `completedAt` with the last sync run before looking for a bug.
+
+### Debt / Workarounds
+- GitHub delays or drops most runs of the hourly crons: real gaps in practice-log were about 3 to 27 hours between 2026-12-09 and 2026-12-18. Solves are delayed, not lost.
+- The "Updated hourly" note under the project cards and the practice-log README ("An hourly workflow") overstate the real frequency.
