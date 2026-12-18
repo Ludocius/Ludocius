@@ -26,10 +26,10 @@
 </a>
 <a href="https://github.com/Ludocius/practice-log">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/practice-log-dark-compact.svg?v=1bb62f39c3" />
-  <source media="(max-width: 640px)" srcset="assets/projects/practice-log-light-compact.svg?v=a2bf3292fc" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/practice-log-dark.svg?v=d16e46f208" />
-  <img alt="practice-log: Active, Codewars and HackerRank practice, one commit per exercise" width="100%" src="assets/projects/practice-log-light.svg?v=9b61186800" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/practice-log-dark-compact.svg?v=980adb2dbd" />
+  <source media="(max-width: 640px)" srcset="assets/projects/practice-log-light-compact.svg?v=ee5505f5b4" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/practice-log-dark.svg?v=f290c36794" />
+  <img alt="practice-log: Active, Codewars and HackerRank practice, one commit per exercise" width="100%" src="assets/projects/practice-log-light.svg?v=539de7088e" />
 </picture>
 </a>
 <a href="https://github.com/Ludocius/.github">
@@ -56,10 +56,10 @@
 
 <!-- activity:start -->
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-compact.svg?v=ee87d6ab98" />
-  <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg?v=455fd758a6" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=16343212cd" />
-  <img alt="GitHub activity this year" title="Last: opened issue #751: feat(bench): run the nightly and the release bench gate on a fixed ha… · Ludocius/creep · 2026-12-18 02:24 UTC" width="100%" src="assets/stats-light.svg?v=726ed390fc" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-compact.svg?v=ee33741e2a" />
+  <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg?v=1402c270d1" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=8f9ed766f2" />
+  <img alt="GitHub activity this year" title="Last: opened issue #751: feat(bench): run the nightly and the release bench gate on a fixed ha… · Ludocius/creep · 2026-12-18 02:24 UTC" width="100%" src="assets/stats-light.svg?v=7cfa31c11d" />
 </picture>
 <!-- activity:end -->
 
