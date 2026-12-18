@@ -5,7 +5,7 @@ Shared memory for the Ludocius GitHub profile repo: decisions, conventions, debt
 ## Current State
 <!-- Bounded digest, max 40 lines, each line max 200 characters. History below is append-only. -->
 - Active spec: none
-- Last checkpoint: Checkpoint [2026-12-17 23:50]
+- Last checkpoint: Checkpoint [2026-12-17 23:53]
 ### Conventions
 - Card scripts read external sites fail-open: a failing source logs `::warning::` and is skipped, the workflow must not fail.
 - HackerRank activity comes from `recent_challenges` (cursor paging); never from `submission_histories`, which lags days.
@@ -14,8 +14,9 @@ Shared memory for the Ludocius GitHub profile repo: decisions, conventions, debt
 - Fetches retry only 429/5xx/network errors (3 tries, backoff); other 4xx fail at once. Cards fall back live → basic query → keep old cards.
 - `scripts/version_assets.py` runs last and stamps every README `assets/*.svg` with `?v=<content hash>`; new images need no extra work.
 - Manual refresh order: `sync.yml` in practice-log first, then `stats-card.yml` in Ludocius. Compare `completedAt` with the last run before suspecting a bug.
+- Windows task `practice-log-sync` runs practice-log `trigger_sync.py` every 15 min and starts both workflows only on new practice.
 ### Debt
-- GitHub delays or drops hourly cron runs (real gaps 3-27 h), so solves show late but are not lost; the "Updated hourly" notes overstate it.
+- With the PC off or signed out, only GitHub's crons run, with possible gaps of hours; solves show late but are not lost.
 - practice-log `DESCRIPTION_TOKEN` secret not created yet; its repo "About" stays static until it exists.
 - HackerRank endpoints are undocumented/unofficial; they may change or block runners without notice.
 - GitHub Events API trims PR payloads (no `title`); `last_activity.py` falls back to `PR #n` only.
@@ -122,3 +123,19 @@ Shared memory for the Ludocius GitHub profile repo: decisions, conventions, debt
 ### Debt / Workarounds
 - GitHub delays or drops most runs of the hourly crons: real gaps in practice-log were about 3 to 27 hours between 2026-12-09 and 2026-12-18. Solves are delayed, not lost.
 - The "Updated hourly" note under the project cards and the practice-log README ("An hourly workflow") overstate the real frequency.
+
+## Checkpoint [2026-12-17 23:53]
+
+### Decisions
+- Resolved debt "GitHub delays or drops hourly cron runs": the Windows task `practice-log-sync` runs `trigger_sync.py` every 15 minutes (practice-log `948d21e`) and starts `sync.yml`, then `stats-card.yml`, only when there is new practice.
+- User chose the local task plus more frequent crons over crons only (no guarantee) and an external cron service (needs an account and a stored token).
+- Both workflows are scheduled every 15 minutes as a fallback and check out the branch tip, so a queued run sees the previous push; `stats-card.yml` gained a concurrency group (`01ba55e`).
+- Resolved debt "Updated hourly notes overstate it": card note and practice-log README corrected.
+
+### Conventions
+- `trigger_sync.py` compares the remote `log.json` with `%LOCALAPPDATA%\practice-log\shown.json`, so failed card refreshes and solves recorded by GitHub's own cron are also shown.
+
+### Debt / Workarounds
+- The task only runs with the PC on and the user signed in; otherwise only GitHub's best-effort crons apply.
+- The task runs from the local practice-log folder; if it moves, run `install_trigger.ps1` again. Log: `%LOCALAPPDATA%\practice-log\trigger.log`.
+- The path for a new solve was tested with mocks only; not yet seen with a real kata.
