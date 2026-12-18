@@ -10,10 +10,10 @@
 <!-- projects:start -->
 <a href="https://github.com/Ludocius/creep">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/creep-dark-compact.svg?v=d697a8b7d5" />
-  <source media="(max-width: 640px)" srcset="assets/projects/creep-light-compact.svg?v=6c5e3319f0" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/creep-dark.svg?v=f2ce9a6f1a" />
-  <img alt="creep: Active, Model-agnostic CLI that finds vulnerabilities in your own code with whatever model you have, and tells you what it did not check." width="100%" src="assets/projects/creep-light.svg?v=4131c30231" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/creep-dark-compact.svg?v=0d6d597e4a" />
+  <source media="(max-width: 640px)" srcset="assets/projects/creep-light-compact.svg?v=6581e489f5" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/creep-dark.svg?v=111302cca2" />
+  <img alt="creep: Active, Model-agnostic CLI that finds vulnerabilities in your own code with whatever model you have, and tells you what it did not check." width="100%" src="assets/projects/creep-light.svg?v=bfc95fe10d" />
 </picture>
 </a>
 <a href="https://github.com/yeisonrestrepo/code-conductor">
@@ -56,10 +56,10 @@
 
 <!-- activity:start -->
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-compact.svg?v=9a274ab8b9" />
-  <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg?v=983b3581a3" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=2bf053f103" />
-  <img alt="GitHub activity this year" title="Last: closed issue #715: fix(cli): --stats counts a request refused by the gateway (no consent… · Ludocius/creep · 2026-12-17 21:13 UTC" width="100%" src="assets/stats-light.svg?v=3a26dc3214" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-compact.svg?v=8caf4c35a0" />
+  <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg?v=6a4e58e01c" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=ff220eccc3" />
+  <img alt="GitHub activity this year" title="Last: commented on #742: fix(redact): spare a note&#x27;s config name only when every word is common · Ludocius/creep · 2026-12-18 00:30 UTC" width="100%" src="assets/stats-light.svg?v=33b8fcfad5" />
 </picture>
 <!-- activity:end -->
 
