@@ -18,10 +18,10 @@
 </a>
 <a href="https://github.com/yeisonrestrepo/code-conductor">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark-compact.svg?v=75aa617db8" />
-  <source media="(max-width: 640px)" srcset="assets/projects/code-conductor-light-compact.svg?v=70faa02bfc" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark.svg?v=1185fb1a97" />
-  <img alt="code-conductor: Active, A harness for AI coding agents, built for Claude Code with partial support for OpenCode, Antigravity CLI and Codex CLI: guardrails that check an agent&#x27;s commands before they run, a spec-first workflow, and project memory the next session reads." width="100%" src="assets/projects/code-conductor-light.svg?v=776502997c" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark-compact.svg?v=9ca6715897" />
+  <source media="(max-width: 640px)" srcset="assets/projects/code-conductor-light-compact.svg?v=a4865e24b3" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark.svg?v=2284bffe0d" />
+  <img alt="code-conductor: Active, A harness for AI coding agents, built for Claude Code with partial support for OpenCode, Antigravity CLI and Codex CLI: guardrails that check an agent&#x27;s commands before they run, a spec-first workflow, and project memory the next session reads." width="100%" src="assets/projects/code-conductor-light.svg?v=6f0aeea5d9" />
 </picture>
 </a>
 <a href="https://github.com/Ludocius/practice-log">
@@ -56,10 +56,10 @@
 
 <!-- activity:start -->
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-compact.svg?v=ee33741e2a" />
-  <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg?v=1402c270d1" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=8f9ed766f2" />
-  <img alt="GitHub activity this year" title="Last: opened issue #751: feat(bench): run the nightly and the release bench gate on a fixed ha… · Ludocius/creep · 2026-12-18 02:24 UTC" width="100%" src="assets/stats-light.svg?v=7cfa31c11d" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-compact.svg?v=5c83938884" />
+  <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg?v=8bc92bd0b5" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=48924994b9" />
+  <img alt="GitHub activity this year" title="Last: opened issue #751: feat(bench): run the nightly and the release bench gate on a fixed ha… · Ludocius/creep · 2026-12-18 02:24 UTC" width="100%" src="assets/stats-light.svg?v=c3675d833b" />
 </picture>
 <!-- activity:end -->
 
