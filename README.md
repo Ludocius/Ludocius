@@ -10,18 +10,18 @@
 <!-- projects:start -->
 <a href="https://github.com/Ludocius/creep">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/creep-dark-compact.svg?v=410aa9d50f" />
-  <source media="(max-width: 640px)" srcset="assets/projects/creep-light-compact.svg?v=e6eee33d31" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/creep-dark.svg?v=c920f8ae4f" />
-  <img alt="creep: Active, Model-agnostic CLI that finds vulnerabilities in your own code with whatever model you have, and tells you what it did not check." width="100%" src="assets/projects/creep-light.svg?v=ac974239f1" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/creep-dark-compact.svg?v=5cfa902ca6" />
+  <source media="(max-width: 640px)" srcset="assets/projects/creep-light-compact.svg?v=f458cb72f8" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/creep-dark.svg?v=e529334962" />
+  <img alt="creep: Active, Model-agnostic CLI that finds vulnerabilities in your own code with whatever model you have, and tells you what it did not check." width="100%" src="assets/projects/creep-light.svg?v=c41b56a8b8" />
 </picture>
 </a>
 <a href="https://github.com/yeisonrestrepo/code-conductor">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark-compact.svg?v=9ca6715897" />
-  <source media="(max-width: 640px)" srcset="assets/projects/code-conductor-light-compact.svg?v=a4865e24b3" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark.svg?v=2284bffe0d" />
-  <img alt="code-conductor: Active, A harness for AI coding agents, built for Claude Code with partial support for OpenCode, Antigravity CLI and Codex CLI: guardrails that check an agent&#x27;s commands before they run, a spec-first workflow, and project memory the next session reads." width="100%" src="assets/projects/code-conductor-light.svg?v=6f0aeea5d9" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark-compact.svg?v=b0dedba1c8" />
+  <source media="(max-width: 640px)" srcset="assets/projects/code-conductor-light-compact.svg?v=2b08a1decf" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark.svg?v=0d8b11f937" />
+  <img alt="code-conductor: Active, A harness for AI coding agents, built for Claude Code with partial support for OpenCode, Antigravity CLI and Codex CLI: guardrails that check an agent&#x27;s commands before they run, a spec-first workflow, and project memory the next session reads." width="100%" src="assets/projects/code-conductor-light.svg?v=05700c5508" />
 </picture>
 </a>
 <a href="https://github.com/Ludocius/practice-log">
@@ -56,10 +56,10 @@
 
 <!-- activity:start -->
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-compact.svg?v=5c83938884" />
-  <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg?v=8bc92bd0b5" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=48924994b9" />
-  <img alt="GitHub activity this year" title="Last: opened issue #751: feat(bench): run the nightly and the release bench gate on a fixed ha… · Ludocius/creep · 2026-12-18 02:24 UTC" width="100%" src="assets/stats-light.svg?v=c3675d833b" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-compact.svg?v=f28d12a553" />
+  <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg?v=14ed74eec8" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=31a23729fe" />
+  <img alt="GitHub activity this year" title="Last: merged PR #530 · yeisonrestrepo/code-conductor · 2026-12-18 16:31 UTC" width="100%" src="assets/stats-light.svg?v=e2a0c7c4b4" />
 </picture>
 <!-- activity:end -->
 
