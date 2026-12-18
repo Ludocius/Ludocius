@@ -176,7 +176,7 @@ def card(project, theme, width):
 
 
 def readme_block(projects):
-    note = (f"<sub>Updated hourly. Active: commits in the last {ACTIVE_DAYS} days; slowing down: last "
+    note = (f"<sub>Updated several times a day. Active: commits in the last {ACTIVE_DAYS} days; slowing down: last "
             f"{SLOWING_DAYS} days; inactive: older; concluded: archived repository.</sub>")
     cards = [picture(f'assets/projects/{p["name"]}', f'{p["name"]}: {p["status"]}, {p["about"]}',
                      link=p["url"]) for p in projects]

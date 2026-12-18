@@ -2,17 +2,22 @@ name: profile cards
 
 on:
   schedule:
-    - cron: "17 * * * *"
+    # GitHub delays or drops many scheduled runs; asking often shortens the gaps.
+    - cron: "2,17,32,47 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency: cards
 
 jobs:
   render:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }} # the branch tip: a queued run must see what the previous one pushed
       - name: Render cards
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

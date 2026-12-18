@@ -49,7 +49,7 @@
 </picture>
 </a>
 
-<sub>Updated hourly. Active: commits in the last 14 days; slowing down: last 60 days; inactive: older; concluded: archived repository.</sub>
+<sub>Updated several times a day. Active: commits in the last 14 days; slowing down: last 60 days; inactive: older; concluded: archived repository.</sub>
 <!-- projects:end -->
 
 ## GitHub activity
