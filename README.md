@@ -26,10 +26,10 @@
 </a>
 <a href="https://github.com/Ludocius/practice-log">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/practice-log-dark-compact.svg?v=980adb2dbd" />
-  <source media="(max-width: 640px)" srcset="assets/projects/practice-log-light-compact.svg?v=ee5505f5b4" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/practice-log-dark.svg?v=f290c36794" />
-  <img alt="practice-log: Active, Codewars and HackerRank practice, one commit per exercise" width="100%" src="assets/projects/practice-log-light.svg?v=539de7088e" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/practice-log-dark-compact.svg?v=d1e89f3d0f" />
+  <source media="(max-width: 640px)" srcset="assets/projects/practice-log-light-compact.svg?v=d83c612576" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/practice-log-dark.svg?v=2ebbf233b7" />
+  <img alt="practice-log: Active, Codewars and HackerRank practice, one commit per exercise" width="100%" src="assets/projects/practice-log-light.svg?v=9be4add5c6" />
 </picture>
 </a>
 <a href="https://github.com/Ludocius/.github">
@@ -56,10 +56,10 @@
 
 <!-- activity:start -->
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-compact.svg?v=e28833a6f1" />
-  <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg?v=afcb4ac5a6" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=31f2c2f62e" />
-  <img alt="GitHub activity this year" title="Last: merged PR #574 · yeisonrestrepo/code-conductor · 2026-12-19 16:06 UTC" width="100%" src="assets/stats-light.svg?v=875e3d7e57" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-compact.svg?v=c112775d35" />
+  <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg?v=6b1b665582" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=c666accaae" />
+  <img alt="GitHub activity this year" title="Last: merged PR #574 · yeisonrestrepo/code-conductor · 2026-12-19 16:06 UTC" width="100%" src="assets/stats-light.svg?v=429b11d4c2" />
 </picture>
 <!-- activity:end -->
 
