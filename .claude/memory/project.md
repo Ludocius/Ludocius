@@ -5,14 +5,16 @@ Shared memory for the Ludocius GitHub profile repo: decisions, conventions, debt
 ## Current State
 <!-- Bounded digest, max 40 lines, each line max 200 characters. History below is append-only. -->
 - Active spec: none
-- Last checkpoint: Checkpoint [2026-12-17 23:53]
+- Last checkpoint: Checkpoint [2026-12-19 18:34]
 ### Conventions
 - Card scripts read external sites fail-open: a failing source logs `::warning::` and is skipped, the workflow must not fail.
 - HackerRank activity comes from `recent_challenges` (cursor paging); never from `submission_histories`, which lags days.
 - Exercises cell = Codewars katas completed + HackerRank challenges solved in the current year (same scope as other cells).
 - Practice mirroring lives in separate public repo `Ludocius/practice-log`, one commit per exercise, author = noreply email.
 - Fetches retry only 429/5xx/network errors (3 tries, backoff); other 4xx fail at once. Cards fall back live → basic query → keep old cards.
-- `scripts/version_assets.py` runs last and stamps every README `assets/*.svg` with `?v=<content hash>`; new images need no extra work.
+- `scripts/version_assets.py` pins every README `assets/*.svg` to the raw URL of its last commit SHA; `?v=` does not bust GitHub's cache.
+- `stats-card.yml` commits the cards first, then the README that points at them, and needs `fetch-depth: 0`.
+- Project cards: pills are only for the stack and use the status color; the status is a "state" metric beside commits and last activity.
 - Manual refresh order: `sync.yml` in practice-log first, then `stats-card.yml` in Ludocius. Compare `completedAt` with the last run before suspecting a bug.
 - Windows task `practice-log-sync` runs practice-log `trigger_sync.py` every 15 min and starts both workflows only on new practice.
 ### Debt
@@ -21,6 +23,7 @@ Shared memory for the Ludocius GitHub profile repo: decisions, conventions, debt
 - HackerRank endpoints are undocumented/unofficial; they may change or block runners without notice.
 - GitHub Events API trims PR payloads (no `title`); `last_activity.py` falls back to `PR #n` only.
 - `actions/checkout@v4` triggers a Node 20 deprecation warning in both repos; bump to v5 later. (Resolved 2026-12-08: v5.)
+- Stack pills hide languages under 0.25% and build/template/markup files (`NOT_STACK`), so a card lists fewer languages than GitHub.
 <!-- end current state -->
 
 ## Checkpoint [2026-12-08 16:30]
@@ -139,3 +142,22 @@ Shared memory for the Ludocius GitHub profile repo: decisions, conventions, debt
 - The task only runs with the PC on and the user signed in; otherwise only GitHub's best-effort crons apply.
 - The task runs from the local practice-log folder; if it moves, run `install_trigger.ps1` again. Log: `%LOCALAPPDATA%\practice-log\trigger.log`.
 - The path for a new solve was tested with mocks only; not yet seen with a real kata.
+
+## Checkpoint [2026-12-19 18:34]
+
+### Decisions
+- Corrected the `?v=<hash>` cache busting (2026-12-15 checkpoints), which never worked: GitHub redirects `/raw/master/x.svg?v=` to raw.githubusercontent.com without the query, and that CDN ignores queries and caches for 300 s.
+- README images are now pinned by commit (`cd835ba`): `version_assets.py` writes `https://raw.githubusercontent.com/<repo>/<last commit sha>/<path>`, so a changed card gets a new path and an unchanged one keeps its URL.
+- Project cards show the stack from GitHub's detected languages, up to 3 (`bac9a9f`). Hexagon outlines were tried first and replaced by the existing status pill for a single style (`4dabfbf`).
+- The status moved from a pill to a "state" figure in the metrics row (`94d79c7`).
+- Links (`54303e2`): LinkedIn badge removed because the GitHub profile already shows it, Credly added, and Coursera now points to a certificate page because Coursera discontinued its profile pages.
+
+### Conventions
+- The workflow commits assets ("chore: refresh profile cards") before the README ("chore: point the README at the current cards"), because the pin needs the SHA of the asset commit; checkout uses `fetch-depth: 0` for the same reason.
+- New pills reuse `pill()` in white text on the project's status color; stack is a right-aligned column on wide cards and a row on compact ones.
+- Check image changes on the live profile in a browser, not only by fetching the SVG: the fetch looked right while the browser showed a stale card.
+
+### Debt / Workarounds
+- `stack()` drops `NOT_STACK` entries (Makefile, Dockerfile, Go Template, Tape, HTML, CSS) and shares under 0.25%, so creep shows only Go and Shell.
+- Credly cannot import Coursera certificates: it accepts only Microsoft, Oracle, Pluralsight and Open Badges.
+- The Coursera badge links to one certificate, since there is no public profile page to link to.
