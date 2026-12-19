@@ -85,12 +85,6 @@
   },
   "links": [
     {
-      "name": "linkedin",
-      "label": "LinkedIn",
-      "icon": "in",
-      "url": "https://www.linkedin.com/in/luisfermarroquin/"
-    },
-    {
       "name": "codewars",
       "label": "Codewars",
       "icon": "CW",

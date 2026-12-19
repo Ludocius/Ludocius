@@ -8,7 +8,7 @@ import time
 import urllib.error
 import urllib.request
 
-from cards import esc, frame, hexagon, picture, pill, text_width, wrap, write_variants
+from cards import WIDTHS, esc, frame, hexagon, picture, pill, rank_badge, text_width, wrap, write_variants
 
 # Repos left out on purpose: the profile repo itself and work the owner chose not to list.
 EXCLUDED = {"Ludocius/Ludocius", "JuanOlaya/juanolaya.github.io"}
@@ -19,16 +19,21 @@ PAD, LINE = 20, 17
 RECENT_DAYS, MAX_RECENT_PRS, MAX_TITLE = 30, 2, 90
 CONVENTIONAL_PREFIX = re.compile(r"^\w+(\([^)]*\))?!?:\s*")
 RETRIES = 3
+# Build files and templates count as languages on GitHub but say nothing about a project's stack.
+NOT_STACK = {"Makefile", "Dockerfile", "Go Template", "Tape", "HTML", "CSS"}
+MAX_STACK, MIN_STACK_SHARE = 3, 0.0025
+BADGE_WIDTH, BADGE_STEP = 96, 28
 
 REPO_FIELDS = "name nameWithOwner url description isArchived isFork owner{login}"
-# Live fields feed the generated bullets; they are optional, so a query without them is the fallback.
+# Live fields feed the generated bullets and stack badges; they are optional, so a query without them is the fallback.
 RELEASE_FIELDS = "releases(first:1,orderBy:{field:CREATED_AT,direction:DESC}){totalCount nodes{tagName publishedAt}}"
+LANGUAGE_FIELDS = "languages(first:10,orderBy:{field:SIZE,direction:DESC}){totalSize edges{size node{name}}}"
 PR_CONTRIBUTIONS = """pullRequestContributionsByRepository(maxRepositories:50){repository{nameWithOwner}
 contributions(first:20,orderBy:{direction:DESC}){nodes{pullRequest{title merged mergedAt}}}}"""
 
 
 def build_query(live):
-    repo_fields = f"{REPO_FIELDS} {RELEASE_FIELDS}" if live else REPO_FIELDS
+    repo_fields = f"{REPO_FIELDS} {RELEASE_FIELDS} {LANGUAGE_FIELDS}" if live else REPO_FIELDS
     return f"""query($login:String!,$from:DateTime!){{user(login:$login){{contributionsCollection(from:$from){{
 commitContributionsByRepository(maxRepositories:50){{repository{{{repo_fields}}}
 contributions(first:100,orderBy:{{field:OCCURRED_AT,direction:DESC}}){{nodes{{occurredAt commitCount}}}}}}
@@ -108,6 +113,13 @@ def recent_prs(collection_data, today):
     return titles
 
 
+def stack(repo):
+    languages = repo.get("languages") or {}
+    smallest = languages.get("totalSize", 0) * MIN_STACK_SHARE
+    names = [edge["node"]["name"] for edge in languages.get("edges") or [] if edge["size"] >= smallest]
+    return [name for name in names if name not in NOT_STACK][:MAX_STACK]
+
+
 def live_highlights(repo, pr_titles):
     release = release_line(repo)
     return ([release] if release else []) + [f"Merged: {title}" for title in pr_titles]
@@ -130,19 +142,20 @@ def summarize(entry, login, today, highlights, pr_titles):
                  if (today - datetime.date.fromisoformat(n["occurredAt"][:10])).days <= 30)
     rank, label = status(repo, (today - last).days)
     return {"rank": rank, "recent": recent, "status": label, "last": last.isoformat(),
-            "name": repo["name"], "full": repo["nameWithOwner"], "url": repo["url"],
+            "name": repo["name"], "full": repo["nameWithOwner"], "url": repo["url"], "stack": stack(repo),
             "role": "Creator" if repo["owner"]["login"] == login else "Contributor",
             "about": repo["description"] or "", "highlights": highlights.get(repo["nameWithOwner"], []) +
                           live_highlights(repo, pr_titles.get(repo["nameWithOwner"], []))}
 
 
 def text_lines(project, theme, width, y):
+    """width is the space the text may use, without the card's padding."""
     parts = []
-    for line in wrap(project["about"], width - 2 * PAD, 12):
+    for line in wrap(project["about"], width, 12):
         parts.append(f'<text x="{PAD}" y="{y}" class="body" fill="{theme["muted"]}">{esc(line)}</text>')
         y += LINE
     for point in project["highlights"]:
-        for i, line in enumerate(wrap(point, width - 2 * PAD - 14, 12)):
+        for i, line in enumerate(wrap(point, width - 14, 12)):
             bullet = f'<tspan x="{PAD}">•</tspan>' if i == 0 else ""
             parts.append(f'<text y="{y}" class="body" fill="{theme["text"]}">{bullet}'
                          f'<tspan x="{PAD + 14}">{esc(line)}</tspan></text>')
@@ -162,6 +175,18 @@ def metrics(project, theme, y):
     return "".join(parts), y + 44
 
 
+def stack_column(project, theme, width):
+    x, y = width - PAD - BADGE_WIDTH, 52
+    badges = [rank_badge(x, y + i * BADGE_STEP, BADGE_WIDTH, name, theme) for i, name in enumerate(project["stack"])]
+    return "".join(badges), y + len(badges) * BADGE_STEP
+
+
+def stack_row(project, theme, y):
+    badges = [rank_badge(PAD + i * (BADGE_WIDTH + 8), y, BADGE_WIDTH, name, theme)
+              for i, name in enumerate(project["stack"])]
+    return "".join(badges), y + (BADGE_STEP if badges else 0)
+
+
 def card(project, theme, width):
     color = STATUS_COLORS[project["status"]]
     title = (hexagon(38, 38, 20, color, project["name"][:2].upper(), 11) +
@@ -170,9 +195,17 @@ def card(project, theme, width):
              f'{esc(project["full"])}</text>')
     pill_x = width - PAD - (text_width(project["status"], 11) + 18)
     _, badge = pill(pill_x, 16, project["status"], theme, fill=color, color="#ffffff")
-    body, y = text_lines(project, theme, width, 84)
+    # Phones have no room for a right column, so there the badges go in a row under the text.
+    if width == WIDTHS["-compact"]:
+        body, y = text_lines(project, theme, width - 2 * PAD, 84)
+        badges, y = stack_row(project, theme, y - 6)
+        bottom = 0
+    else:
+        column = BADGE_WIDTH + PAD if project["stack"] else 0
+        body, y = text_lines(project, theme, width - 2 * PAD - column, 84)
+        badges, bottom = stack_column(project, theme, width)
     figures, y = metrics(project, theme, y + 4)
-    return frame(width, y + 6, theme, title + badge + body + figures, f'{project["name"]}: {project["status"]}')
+    return frame(width, max(y, bottom) + 6, theme, title + badge + body + badges + figures, f'{project["name"]}: {project["status"]}')
 
 
 def readme_block(projects):

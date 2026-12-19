@@ -74,7 +74,6 @@
 
 ## Links
 
-<a href="https://www.linkedin.com/in/luisfermarroquin/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg?v=b945ac20f4" /><img alt="LinkedIn" height="44" src="assets/link-linkedin-light.svg?v=4c79c249e9" /></picture></a>
 <a href="https://www.codewars.com/users/Ludocius"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-codewars-dark.svg?v=d767c57656" /><img alt="Codewars" height="44" src="assets/link-codewars-light.svg?v=76bf21f784" /></picture></a>
 <a href="https://www.hackerrank.com/profile/Ludocius"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-hackerrank-dark.svg?v=e3fe080c12" /><img alt="HackerRank" height="44" src="assets/link-hackerrank-light.svg?v=39733cd740" /></picture></a>
 <a href="https://www.coursera.org/user/9f6be8385667b5184b46bcaf4a8427d3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-coursera-dark.svg?v=106febebac" /><img alt="Coursera" height="44" src="assets/link-coursera-light.svg?v=18381888a1" /></picture></a>
