@@ -10,10 +10,10 @@
 <!-- projects:start -->
 <a href="https://github.com/yeisonrestrepo/code-conductor">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark-compact.svg?v=98d260ead5" />
-  <source media="(max-width: 640px)" srcset="assets/projects/code-conductor-light-compact.svg?v=cf394d88b5" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark.svg?v=baaf7d7bf1" />
-  <img alt="code-conductor: Active, A harness for AI coding agents, built for Claude Code with partial support for OpenCode, Antigravity CLI and Codex CLI: guardrails that check an agent&#x27;s commands before they run, a spec-first workflow, and project memory the next session reads." width="100%" src="assets/projects/code-conductor-light.svg?v=39c572f644" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark-compact.svg?v=adee5adab9" />
+  <source media="(max-width: 640px)" srcset="assets/projects/code-conductor-light-compact.svg?v=88389ae19d" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark.svg?v=8995f5873d" />
+  <img alt="code-conductor: Active, A harness for AI coding agents, built for Claude Code with partial support for OpenCode, Antigravity CLI and Codex CLI: guardrails that check an agent&#x27;s commands before they run, a spec-first workflow, and project memory the next session reads." width="100%" src="assets/projects/code-conductor-light.svg?v=dcaefd2d07" />
 </picture>
 </a>
 <a href="https://github.com/Ludocius/creep">
@@ -56,10 +56,10 @@
 
 <!-- activity:start -->
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-compact.svg?v=8cd841669e" />
-  <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg?v=98f002c483" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=9bdebabcc6" />
-  <img alt="GitHub activity this year" title="Last: closed issue #568: CI: creep nightly with reports only the owner can read [FEAT-078] · yeisonrestrepo/code-conductor · 2026-12-19 15:35 UTC" width="100%" src="assets/stats-light.svg?v=8f710cd646" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-compact.svg?v=e28833a6f1" />
+  <source media="(max-width: 640px)" srcset="assets/stats-light-compact.svg?v=afcb4ac5a6" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=31f2c2f62e" />
+  <img alt="GitHub activity this year" title="Last: merged PR #574 · yeisonrestrepo/code-conductor · 2026-12-19 16:06 UTC" width="100%" src="assets/stats-light.svg?v=875e3d7e57" />
 </picture>
 <!-- activity:end -->
 
