@@ -163,11 +163,13 @@ def text_lines(project, theme, width, y):
     return "".join(parts), y
 
 
-def metrics(project, theme, y):
-    cells = [(f'{project["recent"]:,}', "commits · 30 days"), (project["last"], "last activity")]
+def metrics(project, theme, width, y):
+    cells = [(f'{project["recent"]:,}', "commits · 30 days"), (project["last"], "last activity"),
+             (project["status"], "state")]
+    step = 130 if width == WIDTHS["-compact"] else 150
     parts = []
     for i, (value, label) in enumerate(cells):
-        x = PAD + i * 150
+        x = PAD + i * step
         parts.append(f'<text x="{x}" y="{y + 18}" class="value" style="text-anchor:start" '
                      f'fill="{theme["text"]}">{esc(value)}</text>'
                      f'<text x="{x}" y="{y + 34}" class="label" style="text-anchor:start" '
@@ -180,7 +182,7 @@ def pill_width(label):
 
 
 def stack_column(project, theme, width, color):
-    parts, y = [], 16 + PILL_STEP
+    parts, y = [], 16
     for name in project["stack"]:
         parts.append(pill(width - PAD - pill_width(name), y, name, theme, fill=color, color="#ffffff")[1])
         y += PILL_STEP
@@ -202,8 +204,6 @@ def card(project, theme, width):
              f'<text x="68" y="34" class="name" fill="{theme["text"]}">{esc(project["name"])}</text>'
              f'<text x="68" y="52" class="small" fill="{theme["muted"]}">{project["role"]} · '
              f'{esc(project["full"])}</text>')
-    pill_x = width - PAD - pill_width(project["status"])
-    _, badge = pill(pill_x, 16, project["status"], theme, fill=color, color="#ffffff")
     # Phones have no room for a right column, so there the stack goes in a row under the text.
     if width == WIDTHS["-compact"]:
         body, y = text_lines(project, theme, width - 2 * PAD, 84)
@@ -213,8 +213,8 @@ def card(project, theme, width):
         column = max(map(pill_width, project["stack"])) + PAD if project["stack"] else 0
         body, y = text_lines(project, theme, width - 2 * PAD - column, 84)
         pills, bottom = stack_column(project, theme, width, color)
-    figures, y = metrics(project, theme, y + 4)
-    return frame(width, max(y, bottom) + 6, theme, title + badge + body + pills + figures, f'{project["name"]}: {project["status"]}')
+    figures, y = metrics(project, theme, width, y + 4)
+    return frame(width, max(y, bottom) + 6, theme, title + body + pills + figures, f'{project["name"]}: {project["status"]}')
 
 
 def readme_block(projects):
