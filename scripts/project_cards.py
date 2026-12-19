@@ -8,7 +8,7 @@ import time
 import urllib.error
 import urllib.request
 
-from cards import WIDTHS, esc, frame, hexagon, picture, pill, rank_badge, text_width, wrap, write_variants
+from cards import WIDTHS, esc, frame, hexagon, picture, pill, text_width, wrap, write_variants
 
 # Repos left out on purpose: the profile repo itself and work the owner chose not to list.
 EXCLUDED = {"Ludocius/Ludocius", "JuanOlaya/juanolaya.github.io"}
@@ -22,10 +22,10 @@ RETRIES = 3
 # Build files and templates count as languages on GitHub but say nothing about a project's stack.
 NOT_STACK = {"Makefile", "Dockerfile", "Go Template", "Tape", "HTML", "CSS"}
 MAX_STACK, MIN_STACK_SHARE = 3, 0.0025
-BADGE_WIDTH, BADGE_STEP = 96, 28
+PILL_STEP = 28
 
 REPO_FIELDS = "name nameWithOwner url description isArchived isFork owner{login}"
-# Live fields feed the generated bullets and stack badges; they are optional, so a query without them is the fallback.
+# Live fields feed the generated bullets and stack pills; they are optional, so a query without them is the fallback.
 RELEASE_FIELDS = "releases(first:1,orderBy:{field:CREATED_AT,direction:DESC}){totalCount nodes{tagName publishedAt}}"
 LANGUAGE_FIELDS = "languages(first:10,orderBy:{field:SIZE,direction:DESC}){totalSize edges{size node{name}}}"
 PR_CONTRIBUTIONS = """pullRequestContributionsByRepository(maxRepositories:50){repository{nameWithOwner}
@@ -175,16 +175,25 @@ def metrics(project, theme, y):
     return "".join(parts), y + 44
 
 
-def stack_column(project, theme, width):
-    x, y = width - PAD - BADGE_WIDTH, 52
-    badges = [rank_badge(x, y + i * BADGE_STEP, BADGE_WIDTH, name, theme) for i, name in enumerate(project["stack"])]
-    return "".join(badges), y + len(badges) * BADGE_STEP
+def pill_width(label):
+    return text_width(label, 11) + 18
 
 
-def stack_row(project, theme, y):
-    badges = [rank_badge(PAD + i * (BADGE_WIDTH + 8), y, BADGE_WIDTH, name, theme)
-              for i, name in enumerate(project["stack"])]
-    return "".join(badges), y + (BADGE_STEP if badges else 0)
+def stack_column(project, theme, width, color):
+    parts, y = [], 16 + PILL_STEP
+    for name in project["stack"]:
+        parts.append(pill(width - PAD - pill_width(name), y, name, theme, fill=color, color="#ffffff")[1])
+        y += PILL_STEP
+    return "".join(parts), y
+
+
+def stack_row(project, theme, y, color):
+    parts, x = [], PAD
+    for name in project["stack"]:
+        used, shape = pill(x, y, name, theme, fill=color, color="#ffffff")
+        parts.append(shape)
+        x += used + 6
+    return "".join(parts), y + (PILL_STEP if parts else 0)
 
 
 def card(project, theme, width):
@@ -193,19 +202,19 @@ def card(project, theme, width):
              f'<text x="68" y="34" class="name" fill="{theme["text"]}">{esc(project["name"])}</text>'
              f'<text x="68" y="52" class="small" fill="{theme["muted"]}">{project["role"]} · '
              f'{esc(project["full"])}</text>')
-    pill_x = width - PAD - (text_width(project["status"], 11) + 18)
+    pill_x = width - PAD - pill_width(project["status"])
     _, badge = pill(pill_x, 16, project["status"], theme, fill=color, color="#ffffff")
-    # Phones have no room for a right column, so there the badges go in a row under the text.
+    # Phones have no room for a right column, so there the stack goes in a row under the text.
     if width == WIDTHS["-compact"]:
         body, y = text_lines(project, theme, width - 2 * PAD, 84)
-        badges, y = stack_row(project, theme, y - 6)
+        pills, y = stack_row(project, theme, y - 6, color)
         bottom = 0
     else:
-        column = BADGE_WIDTH + PAD if project["stack"] else 0
+        column = max(map(pill_width, project["stack"])) + PAD if project["stack"] else 0
         body, y = text_lines(project, theme, width - 2 * PAD - column, 84)
-        badges, bottom = stack_column(project, theme, width)
+        pills, bottom = stack_column(project, theme, width, color)
     figures, y = metrics(project, theme, y + 4)
-    return frame(width, max(y, bottom) + 6, theme, title + badge + body + badges + figures, f'{project["name"]}: {project["status"]}')
+    return frame(width, max(y, bottom) + 6, theme, title + badge + body + pills + figures, f'{project["name"]}: {project["status"]}')
 
 
 def readme_block(projects):

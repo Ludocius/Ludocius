@@ -54,16 +54,6 @@ def pill(x, y, label, theme, fill=None, color=None):
     return width, shape + text
 
 
-def rank_badge(x, y, width, label, theme):
-    """Codewars rank look: a long outlined hexagon, in the colors of the other cards."""
-    tip, height = 9, 22
-    points = [(x, y + height / 2), (x + tip, y), (x + width - tip, y), (x + width, y + height / 2),
-              (x + width - tip, y + height), (x + tip, y + height)]
-    outline = " ".join(f"{px:.1f},{py:.1f}" for px, py in points)
-    return (f'<polygon points="{outline}" fill="{theme["pill"]}" stroke="{theme["chip"]}" stroke-width="2" stroke-linejoin="round"/>'
-            f'<text x="{x + width / 2:.1f}" y="{y + 15}" class="chip" fill="{theme["text"]}">{esc(label)}</text>')
-
-
 def frame(width, height, theme, body, label):
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height:.0f}" '
             f'viewBox="0 0 {width} {height:.0f}" role="img" aria-label="{esc(label)}">\n'
