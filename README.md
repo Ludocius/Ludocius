@@ -74,9 +74,10 @@
 
 ## Links
 
+<a href="https://www.credly.com/users/luis-fernando-pinzon-marroquin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-credly-dark.svg" /><img alt="Credly" height="44" src="assets/link-credly-light.svg" /></picture></a>
 <a href="https://www.codewars.com/users/Ludocius"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/2232e74ca694bdc585909629e35011c8bc4c417e/assets/link-codewars-dark.svg" /><img alt="Codewars" height="44" src="https://raw.githubusercontent.com/Ludocius/Ludocius/2232e74ca694bdc585909629e35011c8bc4c417e/assets/link-codewars-light.svg" /></picture></a>
 <a href="https://www.hackerrank.com/profile/Ludocius"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/b13c5790e25ba8afbf751e6b2a21f7ae85ec65e1/assets/link-hackerrank-dark.svg" /><img alt="HackerRank" height="44" src="https://raw.githubusercontent.com/Ludocius/Ludocius/b13c5790e25ba8afbf751e6b2a21f7ae85ec65e1/assets/link-hackerrank-light.svg" /></picture></a>
-<a href="https://www.coursera.org/user/9f6be8385667b5184b46bcaf4a8427d3"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/2232e74ca694bdc585909629e35011c8bc4c417e/assets/link-coursera-dark.svg" /><img alt="Coursera" height="44" src="https://raw.githubusercontent.com/Ludocius/Ludocius/2232e74ca694bdc585909629e35011c8bc4c417e/assets/link-coursera-light.svg" /></picture></a>
+<a href="https://www.coursera.org/account/accomplishments/specialization/HKU1EF3CY1QJ"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/2232e74ca694bdc585909629e35011c8bc4c417e/assets/link-coursera-dark.svg" /><img alt="Coursera" height="44" src="https://raw.githubusercontent.com/Ludocius/Ludocius/2232e74ca694bdc585909629e35011c8bc4c417e/assets/link-coursera-light.svg" /></picture></a>
 
 ---
 

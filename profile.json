@@ -85,6 +85,12 @@
   },
   "links": [
     {
+      "name": "credly",
+      "label": "Credly",
+      "icon": "CR",
+      "url": "https://www.credly.com/users/luis-fernando-pinzon-marroquin"
+    },
+    {
       "name": "codewars",
       "label": "Codewars",
       "icon": "CW",
@@ -100,7 +106,7 @@
       "name": "coursera",
       "label": "Coursera",
       "icon": "C",
-      "url": "https://www.coursera.org/user/9f6be8385667b5184b46bcaf4a8427d3"
+      "url": "https://www.coursera.org/account/accomplishments/specialization/HKU1EF3CY1QJ"
     }
   ]
 }
