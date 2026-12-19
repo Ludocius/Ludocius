@@ -56,10 +56,10 @@
 
 <!-- activity:start -->
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/e8c90da5dbcbbdc02df114665c8cefa09a503855/assets/stats-dark-compact.svg" />
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/e8c90da5dbcbbdc02df114665c8cefa09a503855/assets/stats-light-compact.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/e8c90da5dbcbbdc02df114665c8cefa09a503855/assets/stats-dark.svg" />
-  <img alt="GitHub activity this year" title="Last: merged PR #574 · yeisonrestrepo/code-conductor · 2026-12-19 16:06 UTC" width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/e8c90da5dbcbbdc02df114665c8cefa09a503855/assets/stats-light.svg" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/29e126b02a8e663604378e960f7bfc275de6ffa2/assets/stats-dark-compact.svg" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/29e126b02a8e663604378e960f7bfc275de6ffa2/assets/stats-light-compact.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/29e126b02a8e663604378e960f7bfc275de6ffa2/assets/stats-dark.svg" />
+  <img alt="GitHub activity this year" title="Last: merged PR #574 · yeisonrestrepo/code-conductor · 2026-12-19 16:06 UTC" width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/29e126b02a8e663604378e960f7bfc275de6ffa2/assets/stats-light.svg" />
 </picture>
 <!-- activity:end -->
 
@@ -74,7 +74,7 @@
 
 ## Links
 
-<a href="https://www.credly.com/users/luis-fernando-pinzon-marroquin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-credly-dark.svg" /><img alt="Credly" height="44" src="assets/link-credly-light.svg" /></picture></a>
+<a href="https://www.credly.com/users/luis-fernando-pinzon-marroquin"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/54303e2865d9030770e3978883efcf5d452b2ec1/assets/link-credly-dark.svg" /><img alt="Credly" height="44" src="https://raw.githubusercontent.com/Ludocius/Ludocius/54303e2865d9030770e3978883efcf5d452b2ec1/assets/link-credly-light.svg" /></picture></a>
 <a href="https://www.codewars.com/users/Ludocius"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/2232e74ca694bdc585909629e35011c8bc4c417e/assets/link-codewars-dark.svg" /><img alt="Codewars" height="44" src="https://raw.githubusercontent.com/Ludocius/Ludocius/2232e74ca694bdc585909629e35011c8bc4c417e/assets/link-codewars-light.svg" /></picture></a>
 <a href="https://www.hackerrank.com/profile/Ludocius"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/b13c5790e25ba8afbf751e6b2a21f7ae85ec65e1/assets/link-hackerrank-dark.svg" /><img alt="HackerRank" height="44" src="https://raw.githubusercontent.com/Ludocius/Ludocius/b13c5790e25ba8afbf751e6b2a21f7ae85ec65e1/assets/link-hackerrank-light.svg" /></picture></a>
 <a href="https://www.coursera.org/account/accomplishments/specialization/HKU1EF3CY1QJ"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/2232e74ca694bdc585909629e35011c8bc4c417e/assets/link-coursera-dark.svg" /><img alt="Coursera" height="44" src="https://raw.githubusercontent.com/Ludocius/Ludocius/2232e74ca694bdc585909629e35011c8bc4c417e/assets/link-coursera-light.svg" /></picture></a>
