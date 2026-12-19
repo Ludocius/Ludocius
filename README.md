@@ -10,10 +10,10 @@
 <!-- projects:start -->
 <a href="https://github.com/yeisonrestrepo/code-conductor">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark-compact.svg?v=a2035dc810" />
-  <source media="(max-width: 640px)" srcset="assets/projects/code-conductor-light-compact.svg?v=08b2126d01" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark.svg?v=8482208b32" />
-  <img alt="code-conductor: Active, A harness for AI coding agents, built for Claude Code with partial support for OpenCode, Antigravity CLI and Codex CLI: guardrails that check an agent&#x27;s commands before they run, a spec-first workflow, and project memory the next session reads." width="100%" src="assets/projects/code-conductor-light.svg?v=fdfa16cd6f" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark-compact.svg?v=5fe1c87d91" />
+  <source media="(max-width: 640px)" srcset="assets/projects/code-conductor-light-compact.svg?v=d6f411dce5" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/code-conductor-dark.svg?v=72116a77e4" />
+  <img alt="code-conductor: Active, A harness for AI coding agents, built for Claude Code with partial support for OpenCode, Antigravity CLI and Codex CLI: guardrails that check an agent&#x27;s commands before they run, a spec-first workflow, and project memory the next session reads." width="100%" src="assets/projects/code-conductor-light.svg?v=852ff5d3c6" />
 </picture>
 </a>
 <a href="https://github.com/Ludocius/creep">
