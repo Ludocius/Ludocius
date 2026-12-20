@@ -59,7 +59,7 @@
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/5d9e80dab9d65f209e1f488a0d54ef04540ac395/assets/stats-dark-compact.svg" />
   <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/5d9e80dab9d65f209e1f488a0d54ef04540ac395/assets/stats-light-compact.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/5d9e80dab9d65f209e1f488a0d54ef04540ac395/assets/stats-dark.svg" />
-  <img alt="GitHub activity this year" title="Last: merged PR #574 · yeisonrestrepo/code-conductor · 2026-12-19 16:06 UTC" width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/5d9e80dab9d65f209e1f488a0d54ef04540ac395/assets/stats-light.svg" />
+  <img alt="GitHub activity this year" title="Last: pushed to docs/issue-508-codex-support-docs · yeisonrestrepo/code-conductor · 2026-12-18 19:52 UTC" width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/5d9e80dab9d65f209e1f488a0d54ef04540ac395/assets/stats-light.svg" />
 </picture>
 <!-- activity:end -->
 
