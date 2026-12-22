@@ -10,10 +10,10 @@
 <!-- projects:start -->
 <a href="https://github.com/yeisonrestrepo/code-conductor">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/6da20716616cc03f1283bae036f2466d1546ca4e/assets/projects/code-conductor-dark-compact.svg" />
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/6da20716616cc03f1283bae036f2466d1546ca4e/assets/projects/code-conductor-light-compact.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/6da20716616cc03f1283bae036f2466d1546ca4e/assets/projects/code-conductor-dark.svg" />
-  <img alt="code-conductor: Active, A harness for AI coding agents, built for Claude Code with partial support for OpenCode, Antigravity CLI and Codex CLI: guardrails that check an agent&#x27;s commands before they run, a spec-first workflow, and project memory the next session reads." width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/6da20716616cc03f1283bae036f2466d1546ca4e/assets/projects/code-conductor-light.svg" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/d32647f781aafe98bebe524d8cbf2f147a9c1773/assets/projects/code-conductor-dark-compact.svg" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/d32647f781aafe98bebe524d8cbf2f147a9c1773/assets/projects/code-conductor-light-compact.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/d32647f781aafe98bebe524d8cbf2f147a9c1773/assets/projects/code-conductor-dark.svg" />
+  <img alt="code-conductor: Active, A harness for AI coding agents, built for Claude Code with partial support for OpenCode, Antigravity CLI and Codex CLI: guardrails that check an agent&#x27;s commands before they run, a spec-first workflow, and project memory the next session reads." width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/d32647f781aafe98bebe524d8cbf2f147a9c1773/assets/projects/code-conductor-light.svg" />
 </picture>
 </a>
 <a href="https://github.com/Ludocius/creep">
@@ -56,10 +56,10 @@
 
 <!-- activity:start -->
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/6da20716616cc03f1283bae036f2466d1546ca4e/assets/stats-dark-compact.svg" />
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/6da20716616cc03f1283bae036f2466d1546ca4e/assets/stats-light-compact.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/6da20716616cc03f1283bae036f2466d1546ca4e/assets/stats-dark.svg" />
-  <img alt="GitHub activity this year" title="Last: commented on #592: feat: check pull requests for prompt injection before an agent reads … · yeisonrestrepo/code-conductor · 2026-12-21 16:37 UTC" width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/6da20716616cc03f1283bae036f2466d1546ca4e/assets/stats-light.svg" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/d32647f781aafe98bebe524d8cbf2f147a9c1773/assets/stats-dark-compact.svg" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/d32647f781aafe98bebe524d8cbf2f147a9c1773/assets/stats-light-compact.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/d32647f781aafe98bebe524d8cbf2f147a9c1773/assets/stats-dark.svg" />
+  <img alt="GitHub activity this year" title="Last: merged PR #592 · yeisonrestrepo/code-conductor · 2026-12-22 18:54 UTC" width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/d32647f781aafe98bebe524d8cbf2f147a9c1773/assets/stats-light.svg" />
 </picture>
 <!-- activity:end -->
 
