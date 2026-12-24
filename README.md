@@ -10,18 +10,18 @@
 <!-- projects:start -->
 <a href="https://github.com/yeisonrestrepo/code-conductor">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/d32647f781aafe98bebe524d8cbf2f147a9c1773/assets/projects/code-conductor-dark-compact.svg" />
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/d32647f781aafe98bebe524d8cbf2f147a9c1773/assets/projects/code-conductor-light-compact.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/d32647f781aafe98bebe524d8cbf2f147a9c1773/assets/projects/code-conductor-dark.svg" />
-  <img alt="code-conductor: Active, A harness for AI coding agents, built for Claude Code with partial support for OpenCode, Antigravity CLI and Codex CLI: guardrails that check an agent&#x27;s commands before they run, a spec-first workflow, and project memory the next session reads." width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/d32647f781aafe98bebe524d8cbf2f147a9c1773/assets/projects/code-conductor-light.svg" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/64e83ed5ca7a56a0b04556543d7dda60b44e263f/assets/projects/code-conductor-dark-compact.svg" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/64e83ed5ca7a56a0b04556543d7dda60b44e263f/assets/projects/code-conductor-light-compact.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/64e83ed5ca7a56a0b04556543d7dda60b44e263f/assets/projects/code-conductor-dark.svg" />
+  <img alt="code-conductor: Active, A harness for AI coding agents, built for Claude Code with partial support for OpenCode, Antigravity CLI and Codex CLI: guardrails that check an agent&#x27;s commands before they run, a spec-first workflow, and project memory the next session reads." width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/64e83ed5ca7a56a0b04556543d7dda60b44e263f/assets/projects/code-conductor-light.svg" />
 </picture>
 </a>
 <a href="https://github.com/Ludocius/creep">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/919cc1d5a2f1becd89b501ec52c26f96edb9839d/assets/projects/creep-dark-compact.svg" />
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/919cc1d5a2f1becd89b501ec52c26f96edb9839d/assets/projects/creep-light-compact.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/919cc1d5a2f1becd89b501ec52c26f96edb9839d/assets/projects/creep-dark.svg" />
-  <img alt="creep: Active, Model-agnostic CLI that finds vulnerabilities in your own code with whatever model you have, and tells you what it did not check." width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/919cc1d5a2f1becd89b501ec52c26f96edb9839d/assets/projects/creep-light.svg" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/64e83ed5ca7a56a0b04556543d7dda60b44e263f/assets/projects/creep-dark-compact.svg" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/64e83ed5ca7a56a0b04556543d7dda60b44e263f/assets/projects/creep-light-compact.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/64e83ed5ca7a56a0b04556543d7dda60b44e263f/assets/projects/creep-dark.svg" />
+  <img alt="creep: Active, Model-agnostic CLI that finds vulnerabilities in your own code with whatever model you have, and tells you what it did not check." width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/64e83ed5ca7a56a0b04556543d7dda60b44e263f/assets/projects/creep-light.svg" />
 </picture>
 </a>
 <a href="https://github.com/Ludocius/practice-log">
