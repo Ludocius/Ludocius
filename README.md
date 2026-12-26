@@ -18,18 +18,10 @@
 </a>
 <a href="https://github.com/Ludocius/creep">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/7429bdc4c3a03f479f7ce06aae32ab711bffc253/assets/projects/creep-dark-compact.svg" />
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/7429bdc4c3a03f479f7ce06aae32ab711bffc253/assets/projects/creep-light-compact.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/7429bdc4c3a03f479f7ce06aae32ab711bffc253/assets/projects/creep-dark.svg" />
-  <img alt="creep: Active, Model-agnostic CLI that finds vulnerabilities in your own code with whatever model you have, and tells you what it did not check." width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/7429bdc4c3a03f479f7ce06aae32ab711bffc253/assets/projects/creep-light.svg" />
-</picture>
-</a>
-<a href="https://github.com/Ludocius/java-how-to-program-exercises">
-<picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/9cc8e3b8b9c2cb26a149458e9df644b42864dea5/assets/projects/java-how-to-program-exercises-dark-compact.svg" />
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/9cc8e3b8b9c2cb26a149458e9df644b42864dea5/assets/projects/java-how-to-program-exercises-light-compact.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/9cc8e3b8b9c2cb26a149458e9df644b42864dea5/assets/projects/java-how-to-program-exercises-dark.svg" />
-  <img alt="java-how-to-program-exercises: Active, This repository is intended to allocate the exercises and the solution from the book: Java how to program late objects" width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/9cc8e3b8b9c2cb26a149458e9df644b42864dea5/assets/projects/java-how-to-program-exercises-light.svg" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/827cc6a553acf980a72dcffd1a41b676435798ba/assets/projects/creep-dark-compact.svg" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/827cc6a553acf980a72dcffd1a41b676435798ba/assets/projects/creep-light-compact.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/827cc6a553acf980a72dcffd1a41b676435798ba/assets/projects/creep-dark.svg" />
+  <img alt="creep: Active, Model-agnostic CLI that finds vulnerabilities in your own code with whatever model you have, and tells you what it did not check." width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/827cc6a553acf980a72dcffd1a41b676435798ba/assets/projects/creep-light.svg" />
 </picture>
 </a>
 <a href="https://github.com/Ludocius/practice-log">
@@ -48,6 +40,14 @@
   <img alt=".github: Active, Default community health files and funding links for my repositories" width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/17f9d1e2c4388a3f150cdf0312317211d20387fd/assets/projects/.github-light.svg" />
 </picture>
 </a>
+<a href="https://github.com/Ludocius/java-how-to-program-exercises">
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/827cc6a553acf980a72dcffd1a41b676435798ba/assets/projects/java-how-to-program-exercises-dark-compact.svg" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/827cc6a553acf980a72dcffd1a41b676435798ba/assets/projects/java-how-to-program-exercises-light-compact.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/827cc6a553acf980a72dcffd1a41b676435798ba/assets/projects/java-how-to-program-exercises-dark.svg" />
+  <img alt="java-how-to-program-exercises: Active, This repository is intended to allocate the exercises and the solution from the book: Java how to program late objects" width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/827cc6a553acf980a72dcffd1a41b676435798ba/assets/projects/java-how-to-program-exercises-light.svg" />
+</picture>
+</a>
 
 <sub>Updated several times a day. Active: commits in the last 14 days; slowing down: last 60 days; inactive: older; concluded: archived repository.</sub>
 <!-- projects:end -->
@@ -56,10 +56,10 @@
 
 <!-- activity:start -->
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/9cc8e3b8b9c2cb26a149458e9df644b42864dea5/assets/stats-dark-compact.svg" />
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/9cc8e3b8b9c2cb26a149458e9df644b42864dea5/assets/stats-light-compact.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/9cc8e3b8b9c2cb26a149458e9df644b42864dea5/assets/stats-dark.svg" />
-  <img alt="GitHub activity this year" title="Last: merged PR #6 · Ludocius/java-how-to-program-exercises · 2026-12-25 18:49 UTC" width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/9cc8e3b8b9c2cb26a149458e9df644b42864dea5/assets/stats-light.svg" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/827cc6a553acf980a72dcffd1a41b676435798ba/assets/stats-dark-compact.svg" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/827cc6a553acf980a72dcffd1a41b676435798ba/assets/stats-light-compact.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/827cc6a553acf980a72dcffd1a41b676435798ba/assets/stats-dark.svg" />
+  <img alt="GitHub activity this year" title="Last: merged PR #592 · yeisonrestrepo/code-conductor · 2026-12-22 18:54 UTC" width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/827cc6a553acf980a72dcffd1a41b676435798ba/assets/stats-light.svg" />
 </picture>
 <!-- activity:end -->
 
