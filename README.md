@@ -59,7 +59,7 @@
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/6bb073064e51add788a29b5275e0008a753f4748/assets/stats-dark-compact.svg" />
   <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/6bb073064e51add788a29b5275e0008a753f4748/assets/stats-light-compact.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/6bb073064e51add788a29b5275e0008a753f4748/assets/stats-dark.svg" />
-  <img alt="GitHub activity this year" title="Last: merged PR #784 · Ludocius/creep · 2026-12-26 19:59 UTC" width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/6bb073064e51add788a29b5275e0008a753f4748/assets/stats-light.svg" />
+  <img alt="GitHub activity this year" title="Last: pushed to feat/773-corpus-more-languages · Ludocius/creep · 2026-12-26 17:53 UTC" width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/6bb073064e51add788a29b5275e0008a753f4748/assets/stats-light.svg" />
 </picture>
 <!-- activity:end -->
 
