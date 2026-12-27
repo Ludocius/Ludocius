@@ -10,10 +10,10 @@
 <!-- projects:start -->
 <a href="https://github.com/yeisonrestrepo/code-conductor">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/3826dc2d96994e7cb247b603deb6072dc9f77eb7/assets/projects/code-conductor-dark-compact.svg" />
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/3826dc2d96994e7cb247b603deb6072dc9f77eb7/assets/projects/code-conductor-light-compact.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/3826dc2d96994e7cb247b603deb6072dc9f77eb7/assets/projects/code-conductor-dark.svg" />
-  <img alt="code-conductor: Active, A harness for AI coding agents, built for Claude Code with partial support for OpenCode, Antigravity CLI and Codex CLI: guardrails that check an agent&#x27;s commands before they run, a spec-first workflow, and project memory the next session reads." width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/3826dc2d96994e7cb247b603deb6072dc9f77eb7/assets/projects/code-conductor-light.svg" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/9435a2f1f80cbf5f37d872d0087b4c335358dd3b/assets/projects/code-conductor-dark-compact.svg" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/9435a2f1f80cbf5f37d872d0087b4c335358dd3b/assets/projects/code-conductor-light-compact.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/9435a2f1f80cbf5f37d872d0087b4c335358dd3b/assets/projects/code-conductor-dark.svg" />
+  <img alt="code-conductor: Active, A harness for AI coding agents, built for Claude Code with partial support for OpenCode, Antigravity CLI and Codex CLI: guardrails that check an agent&#x27;s commands before they run, a spec-first workflow, and project memory the next session reads." width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/9435a2f1f80cbf5f37d872d0087b4c335358dd3b/assets/projects/code-conductor-light.svg" />
 </picture>
 </a>
 <a href="https://github.com/Ludocius/creep">
