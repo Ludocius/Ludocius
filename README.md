@@ -59,7 +59,7 @@
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/5aaaea1e56f909684ec41f5e1911b4c5ff15e280/assets/stats-dark-compact.svg" />
   <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/5aaaea1e56f909684ec41f5e1911b4c5ff15e280/assets/stats-light-compact.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/5aaaea1e56f909684ec41f5e1911b4c5ff15e280/assets/stats-dark.svg" />
-  <img alt="GitHub activity this year" title="Last: commented on #790: ci(release): one dispatch prepares, tags and verifies a release · Ludocius/creep · 2026-12-27 22:33 UTC" width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/5aaaea1e56f909684ec41f5e1911b4c5ff15e280/assets/stats-light.svg" />
+  <img alt="GitHub activity this year" title="Last: pushed to fix/dependabot-website-domutils-parse5 · Ludocius/creep · 2026-12-26 17:50 UTC" width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/5aaaea1e56f909684ec41f5e1911b4c5ff15e280/assets/stats-light.svg" />
 </picture>
 <!-- activity:end -->
 
