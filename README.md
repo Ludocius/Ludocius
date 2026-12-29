@@ -10,18 +10,18 @@
 <!-- projects:start -->
 <a href="https://github.com/yeisonrestrepo/code-conductor">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/ca37950e8a704e79176e5180cb37d35ccc40e66e/assets/projects/code-conductor-dark-compact.svg" />
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/ca37950e8a704e79176e5180cb37d35ccc40e66e/assets/projects/code-conductor-light-compact.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/ca37950e8a704e79176e5180cb37d35ccc40e66e/assets/projects/code-conductor-dark.svg" />
-  <img alt="code-conductor: Active, A harness for AI coding agents, built for Claude Code with partial support for OpenCode, Antigravity CLI and Codex CLI: guardrails that check an agent&#x27;s commands before they run, a spec-first workflow, and project memory the next session reads." width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/ca37950e8a704e79176e5180cb37d35ccc40e66e/assets/projects/code-conductor-light.svg" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/7c48293f4a0b418784d573eaccd6f295ed4c989b/assets/projects/code-conductor-dark-compact.svg" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/7c48293f4a0b418784d573eaccd6f295ed4c989b/assets/projects/code-conductor-light-compact.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/7c48293f4a0b418784d573eaccd6f295ed4c989b/assets/projects/code-conductor-dark.svg" />
+  <img alt="code-conductor: Active, A harness for AI coding agents, built for Claude Code with partial support for OpenCode, Antigravity CLI and Codex CLI: guardrails that check an agent&#x27;s commands before they run, a spec-first workflow, and project memory the next session reads." width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/7c48293f4a0b418784d573eaccd6f295ed4c989b/assets/projects/code-conductor-light.svg" />
 </picture>
 </a>
 <a href="https://github.com/Ludocius/creep">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/98e97d0fd882bed8c22c365fbc9fc9d96d586dcb/assets/projects/creep-dark-compact.svg" />
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/98e97d0fd882bed8c22c365fbc9fc9d96d586dcb/assets/projects/creep-light-compact.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/98e97d0fd882bed8c22c365fbc9fc9d96d586dcb/assets/projects/creep-dark.svg" />
-  <img alt="creep: Active, Model-agnostic CLI that finds vulnerabilities in your own code with whatever model you have, and tells you what it did not check." width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/98e97d0fd882bed8c22c365fbc9fc9d96d586dcb/assets/projects/creep-light.svg" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/7c48293f4a0b418784d573eaccd6f295ed4c989b/assets/projects/creep-dark-compact.svg" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/7c48293f4a0b418784d573eaccd6f295ed4c989b/assets/projects/creep-light-compact.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/7c48293f4a0b418784d573eaccd6f295ed4c989b/assets/projects/creep-dark.svg" />
+  <img alt="creep: Active, Model-agnostic CLI that finds vulnerabilities in your own code with whatever model you have, and tells you what it did not check." width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/7c48293f4a0b418784d573eaccd6f295ed4c989b/assets/projects/creep-light.svg" />
 </picture>
 </a>
 <a href="https://github.com/Ludocius/practice-log">
@@ -56,10 +56,10 @@
 
 <!-- activity:start -->
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/98e97d0fd882bed8c22c365fbc9fc9d96d586dcb/assets/stats-dark-compact.svg" />
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/98e97d0fd882bed8c22c365fbc9fc9d96d586dcb/assets/stats-light-compact.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/98e97d0fd882bed8c22c365fbc9fc9d96d586dcb/assets/stats-dark.svg" />
-  <img alt="GitHub activity this year" title="Last: closed issue #798: chore(website): record why the six domutils advisories do not apply · Ludocius/creep · 2026-12-29 02:31 UTC" width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/98e97d0fd882bed8c22c365fbc9fc9d96d586dcb/assets/stats-light.svg" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/7c48293f4a0b418784d573eaccd6f295ed4c989b/assets/stats-dark-compact.svg" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/7c48293f4a0b418784d573eaccd6f295ed4c989b/assets/stats-light-compact.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/7c48293f4a0b418784d573eaccd6f295ed4c989b/assets/stats-dark.svg" />
+  <img alt="GitHub activity this year" title="Last: closed issue #795: feat(release): build the controls the release train needs before it g… · Ludocius/creep · 2026-12-29 16:37 UTC" width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/7c48293f4a0b418784d573eaccd6f295ed4c989b/assets/stats-light.svg" />
 </picture>
 <!-- activity:end -->
 
