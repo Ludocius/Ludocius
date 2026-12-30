@@ -59,7 +59,7 @@
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/2a4759744bbc995b58ba07bfeb7883a98d890eb3/assets/stats-dark-compact.svg" />
   <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/2a4759744bbc995b58ba07bfeb7883a98d890eb3/assets/stats-light-compact.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/2a4759744bbc995b58ba07bfeb7883a98d890eb3/assets/stats-dark.svg" />
-  <img alt="GitHub activity this year" title="Last: commented on #805: ci(bench): make the nightly repeatable across runners and set its bas… · Ludocius/creep · 2026-12-30 02:22 UTC" width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/2a4759744bbc995b58ba07bfeb7883a98d890eb3/assets/stats-light.svg" />
+  <img alt="GitHub activity this year" title="Last: pushed to feat/803-repeatable-bench · Ludocius/creep · 2026-12-30 02:23 UTC" width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/2a4759744bbc995b58ba07bfeb7883a98d890eb3/assets/stats-light.svg" />
 </picture>
 <!-- activity:end -->
 
