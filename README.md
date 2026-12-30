@@ -56,10 +56,10 @@
 
 <!-- activity:start -->
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/7b50917a1d02475324c5d57dd4f05b10d35b5fea/assets/stats-dark-compact.svg" />
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/7b50917a1d02475324c5d57dd4f05b10d35b5fea/assets/stats-light-compact.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/7b50917a1d02475324c5d57dd4f05b10d35b5fea/assets/stats-dark.svg" />
-  <img alt="GitHub activity this year" title="Last: labeled issue #804: chore(presets): run the codex control on Linux and decide whether the… · Ludocius/creep · 2026-12-29 23:58 UTC" width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/7b50917a1d02475324c5d57dd4f05b10d35b5fea/assets/stats-light.svg" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/2a4759744bbc995b58ba07bfeb7883a98d890eb3/assets/stats-dark-compact.svg" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/2a4759744bbc995b58ba07bfeb7883a98d890eb3/assets/stats-light-compact.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/2a4759744bbc995b58ba07bfeb7883a98d890eb3/assets/stats-dark.svg" />
+  <img alt="GitHub activity this year" title="Last: commented on #805: ci(bench): make the nightly repeatable across runners and set its bas… · Ludocius/creep · 2026-12-30 02:22 UTC" width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/2a4759744bbc995b58ba07bfeb7883a98d890eb3/assets/stats-light.svg" />
 </picture>
 <!-- activity:end -->
 
