@@ -10,10 +10,10 @@
 <!-- projects:start -->
 <a href="https://github.com/yeisonrestrepo/code-conductor">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/7c48293f4a0b418784d573eaccd6f295ed4c989b/assets/projects/code-conductor-dark-compact.svg" />
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/7c48293f4a0b418784d573eaccd6f295ed4c989b/assets/projects/code-conductor-light-compact.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/7c48293f4a0b418784d573eaccd6f295ed4c989b/assets/projects/code-conductor-dark.svg" />
-  <img alt="code-conductor: Active, A harness for AI coding agents, built for Claude Code with partial support for OpenCode, Antigravity CLI and Codex CLI: guardrails that check an agent&#x27;s commands before they run, a spec-first workflow, and project memory the next session reads." width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/7c48293f4a0b418784d573eaccd6f295ed4c989b/assets/projects/code-conductor-light.svg" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/d816989928a487083a03e5be6b308d02fd543567/assets/projects/code-conductor-dark-compact.svg" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/d816989928a487083a03e5be6b308d02fd543567/assets/projects/code-conductor-light-compact.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/d816989928a487083a03e5be6b308d02fd543567/assets/projects/code-conductor-dark.svg" />
+  <img alt="code-conductor: Active, A harness for AI coding agents, built for Claude Code with partial support for OpenCode, Antigravity CLI and Codex CLI: guardrails that check an agent&#x27;s commands before they run, a spec-first workflow, and project memory the next session reads." width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/d816989928a487083a03e5be6b308d02fd543567/assets/projects/code-conductor-light.svg" />
 </picture>
 </a>
 <a href="https://github.com/Ludocius/creep">
@@ -32,20 +32,20 @@
   <img alt="practice-log: Active, Codewars and HackerRank practice, one commit per exercise" width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/17f9d1e2c4388a3f150cdf0312317211d20387fd/assets/projects/practice-log-light.svg" />
 </picture>
 </a>
-<a href="https://github.com/Ludocius/.github">
-<picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/17f9d1e2c4388a3f150cdf0312317211d20387fd/assets/projects/.github-dark-compact.svg" />
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/17f9d1e2c4388a3f150cdf0312317211d20387fd/assets/projects/.github-light-compact.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/17f9d1e2c4388a3f150cdf0312317211d20387fd/assets/projects/.github-dark.svg" />
-  <img alt=".github: Active, Default community health files and funding links for my repositories" width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/17f9d1e2c4388a3f150cdf0312317211d20387fd/assets/projects/.github-light.svg" />
-</picture>
-</a>
 <a href="https://github.com/Ludocius/java-how-to-program-exercises">
 <picture>
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/827cc6a553acf980a72dcffd1a41b676435798ba/assets/projects/java-how-to-program-exercises-dark-compact.svg" />
   <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/827cc6a553acf980a72dcffd1a41b676435798ba/assets/projects/java-how-to-program-exercises-light-compact.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/827cc6a553acf980a72dcffd1a41b676435798ba/assets/projects/java-how-to-program-exercises-dark.svg" />
   <img alt="java-how-to-program-exercises: Active, This repository is intended to allocate the exercises and the solution from the book: Java how to program late objects" width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/827cc6a553acf980a72dcffd1a41b676435798ba/assets/projects/java-how-to-program-exercises-light.svg" />
+</picture>
+</a>
+<a href="https://github.com/Ludocius/.github">
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/d816989928a487083a03e5be6b308d02fd543567/assets/projects/.github-dark-compact.svg" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/d816989928a487083a03e5be6b308d02fd543567/assets/projects/.github-light-compact.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/d816989928a487083a03e5be6b308d02fd543567/assets/projects/.github-dark.svg" />
+  <img alt=".github: Slowing down, Default community health files and funding links for my repositories" width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/d816989928a487083a03e5be6b308d02fd543567/assets/projects/.github-light.svg" />
 </picture>
 </a>
 
