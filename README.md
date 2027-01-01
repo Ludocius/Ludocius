@@ -10,10 +10,10 @@
 <!-- projects:start -->
 <a href="https://github.com/yeisonrestrepo/code-conductor">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/d816989928a487083a03e5be6b308d02fd543567/assets/projects/code-conductor-dark-compact.svg" />
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/d816989928a487083a03e5be6b308d02fd543567/assets/projects/code-conductor-light-compact.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/d816989928a487083a03e5be6b308d02fd543567/assets/projects/code-conductor-dark.svg" />
-  <img alt="code-conductor: Active, A harness for AI coding agents, built for Claude Code with partial support for OpenCode, Antigravity CLI and Codex CLI: guardrails that check an agent&#x27;s commands before they run, a spec-first workflow, and project memory the next session reads." width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/d816989928a487083a03e5be6b308d02fd543567/assets/projects/code-conductor-light.svg" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/d522d63d98c0462b28307c4392af7d76a4c7df81/assets/projects/code-conductor-dark-compact.svg" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/d522d63d98c0462b28307c4392af7d76a4c7df81/assets/projects/code-conductor-light-compact.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/d522d63d98c0462b28307c4392af7d76a4c7df81/assets/projects/code-conductor-dark.svg" />
+  <img alt="code-conductor: Active, A harness for AI coding agents, built for Claude Code with partial support for OpenCode, Antigravity CLI and Codex CLI: guardrails that check an agent&#x27;s commands before they run, a spec-first workflow, and project memory the next session reads." width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/d522d63d98c0462b28307c4392af7d76a4c7df81/assets/projects/code-conductor-light.svg" />
 </picture>
 </a>
 <a href="https://github.com/Ludocius/creep">
@@ -56,10 +56,10 @@
 
 <!-- activity:start -->
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/5c27c2849308a7a7731432a7fd6eca7d172c2e4e/assets/stats-dark-compact.svg" />
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/5c27c2849308a7a7731432a7fd6eca7d172c2e4e/assets/stats-light-compact.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/5c27c2849308a7a7731432a7fd6eca7d172c2e4e/assets/stats-dark.svg" />
-  <img alt="GitHub activity this year" title="Last: closed issue #809: feat(cli): on a terminal, scan ends with a verdict a developer can re… · Ludocius/creep · 2026-12-31 18:37 UTC" width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/5c27c2849308a7a7731432a7fd6eca7d172c2e4e/assets/stats-light.svg" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/d522d63d98c0462b28307c4392af7d76a4c7df81/assets/stats-dark-compact.svg" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/d522d63d98c0462b28307c4392af7d76a4c7df81/assets/stats-light-compact.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/d522d63d98c0462b28307c4392af7d76a4c7df81/assets/stats-dark.svg" />
+  <img alt="GitHub activity this year" title="Last: closed issue #809: feat(cli): on a terminal, scan ends with a verdict a developer can re… · Ludocius/creep · 2026-12-31 18:37 UTC" width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/d522d63d98c0462b28307c4392af7d76a4c7df81/assets/stats-light.svg" />
 </picture>
 <!-- activity:end -->
 
