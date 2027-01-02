@@ -18,10 +18,10 @@
 </a>
 <a href="https://github.com/Ludocius/creep">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/fef66159f4f8f9c80708a623669774329b44a995/assets/projects/creep-dark-compact.svg" />
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/fef66159f4f8f9c80708a623669774329b44a995/assets/projects/creep-light-compact.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/fef66159f4f8f9c80708a623669774329b44a995/assets/projects/creep-dark.svg" />
-  <img alt="creep: Active, Model-agnostic CLI that finds vulnerabilities in your own code with whatever model you have, and tells you what it did not check." width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/fef66159f4f8f9c80708a623669774329b44a995/assets/projects/creep-light.svg" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/01eb53934ce060ced51a09c3b73bdca7e811bdb2/assets/projects/creep-dark-compact.svg" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/01eb53934ce060ced51a09c3b73bdca7e811bdb2/assets/projects/creep-light-compact.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/01eb53934ce060ced51a09c3b73bdca7e811bdb2/assets/projects/creep-dark.svg" />
+  <img alt="creep: Active, Model-agnostic CLI that finds vulnerabilities in your own code with whatever model you have, and tells you what it did not check." width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/01eb53934ce060ced51a09c3b73bdca7e811bdb2/assets/projects/creep-light.svg" />
 </picture>
 </a>
 <a href="https://github.com/Ludocius/practice-log">
@@ -56,10 +56,10 @@
 
 <!-- activity:start -->
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/fef66159f4f8f9c80708a623669774329b44a995/assets/stats-dark-compact.svg" />
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/fef66159f4f8f9c80708a623669774329b44a995/assets/stats-light-compact.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/fef66159f4f8f9c80708a623669774329b44a995/assets/stats-dark.svg" />
-  <img alt="GitHub activity this year" title="Last: labeled PR #848 · Ludocius/creep · 2027-01-02 00:55 UTC" width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/fef66159f4f8f9c80708a623669774329b44a995/assets/stats-light.svg" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/01eb53934ce060ced51a09c3b73bdca7e811bdb2/assets/stats-dark-compact.svg" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/01eb53934ce060ced51a09c3b73bdca7e811bdb2/assets/stats-light-compact.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ludocius/Ludocius/01eb53934ce060ced51a09c3b73bdca7e811bdb2/assets/stats-dark.svg" />
+  <img alt="GitHub activity this year" title="Last: commented on #848: feat(reader): say who the attacker is in code with no request handler · Ludocius/creep · 2027-01-02 07:28 UTC" width="100%" src="https://raw.githubusercontent.com/Ludocius/Ludocius/01eb53934ce060ced51a09c3b73bdca7e811bdb2/assets/stats-light.svg" />
 </picture>
 <!-- activity:end -->
 
